@@ -1,6 +1,6 @@
 ---
-title: "Diablo 4 - Season 13 Index (Archived)"
-description: "Archived index for Season 13 (Season of Reckoning). Content frozen as of July 2026. See main index for current season."
+title: Diablo 4 - Season 13 Index (Archived)
+description: Archived index for Season 13 (Season of Reckoning). Content frozen as of July 2026. See main index for current season.
 tags:
   - diablo4
   - season13
@@ -12,6 +12,8 @@ expansion: Lord of Hatred
 publish: true
 date: 2026-05-03
 archived: true
+aliases:
+  - Diablo 4 - Season 13 Index
 ---
 
 > [!d4-hero] D4 Season 13 Notes
