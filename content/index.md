@@ -7,6 +7,8 @@ tags:
   - moc
 publish: true
 date: 2026-07-03
+aliases:
+  - D4 Vault Home
 ---
 
 > [!d4-hero] Diablo 4 Knowledge Vault

@@ -1,5 +1,7 @@
 ---
 title: "Guide - Season 14 Endgame Farming & XP Meta"
+aliases:
+  - Guide - Season 14 Endgame Farming & XP Meta
 description: "Complete guide to the Diablo 4 Season 14 endgame farming meta: overlapping Pandemonium Rifts, Paragon 300 strategy, Realmwalkers, Deathtoll Chambers, XP/hr comparison, and the optimal endgame progression loop."
 tags:
   - diablo4

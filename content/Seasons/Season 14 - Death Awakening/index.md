@@ -14,7 +14,7 @@ date: 2026-07-02
 
 > [!d4-hero] D4 Season 14 Notes
 > Season of Death Awakening · Lord of Hatred · Launched June 30, 2026
-> ← [[../index|D4 Vault Home]]
+> ← [[D4 Vault Home]]
 
 ## Build & Character
 

@@ -15,7 +15,7 @@ last_refreshed: 2026-09-16
 
 > [!d4-hero] D4 Season 15 Notes
 > Season of Hell's Legacy · Lord of Hatred · Launched September 15, 2026 (patch 3.2.1, build 73552)
-> ← [[../index|D4 Vault Home]]
+> ← [[D4 Vault Home]]
 
 ## Build & Character
 

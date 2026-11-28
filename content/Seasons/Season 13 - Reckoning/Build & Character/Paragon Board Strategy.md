@@ -113,6 +113,6 @@ Most good build guides include both a "leveling Paragon" and an "endgame Paragon
 
 ## Related Notes
 
-- [[Paragon Board Strategies]]
+- [[Paragon Board Strategy]]
 - [[War Plans - Group Play Mechanics]]
 - [[Gold Farming]]

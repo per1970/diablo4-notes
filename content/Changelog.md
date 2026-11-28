@@ -1,6 +1,10 @@
 ---
 title: Vault Changelog
 description: Tracking additions and updates to the D4 knowledge vault.
+tags:
+  - diablo4
+  - vault-meta
+  - changelog
 publish: true
 date: 2026-09-16
 ---
