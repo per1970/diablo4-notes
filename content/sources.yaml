@@ -38,7 +38,11 @@ sources:
     reliability: high
     update_cadence: frequent
     language: en
-    notes: Deep mechanics testing, build optimization, damage calculations.
+    notes: >-
+      Deep mechanics testing, build optimization, damage calculations.
+      His S15 tier list is a d4builds.gg collaboration: his tier list and the d4builds.gg tier list
+      are ONE artifact published on two domains. Count it once when weighing source consensus —
+      counting both as independent overstates agreement (noted 2026-09-16).
 
   - name: RageGamingVideos
     platform: youtube
@@ -169,7 +173,10 @@ sources:
     reliability: medium
     update_cadence: frequent
     language: en
-    notes: Community build planner. Good for build variety and discovering niche setups.
+    notes: >-
+      Community build planner. Good for build variety and discovering niche setups.
+      Its S15 tier list is the same artifact as Rob2628's — see that entry and count it once,
+      not twice (noted 2026-09-16).
 
   - name: Boostmatch.gg
     platform: web
