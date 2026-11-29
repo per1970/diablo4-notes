@@ -171,7 +171,7 @@ Nine ranks. Cumulative rewards include **up to 11 Skill Points**, **42 Paragon P
 
 ## System-level bug fixes
 
-Twenty-eight listed. The ones with farm or economy consequences:
+Twenty-six listed. The ones with farm or economy consequences:
 
 - **A Hell's Prize chest in Scosglen could respawn and be farmed without limit** — closed.
 - A **Butcher despawn during a Pit run** could fail the activity; the War Plans tooltip now says moving too far away can cause failure.
