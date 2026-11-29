@@ -1,7 +1,7 @@
 .DS_Store
 .gitignore
 node_modules
-public
+public*
 prof
 tsconfig.tsbuildinfo
 .obsidian
@@ -10,3 +10,4 @@ private/
 .replit
 replit.nix
 content/COMMIT_MSG.txt
+content/_scratch/
