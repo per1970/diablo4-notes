@@ -1,0 +1,80 @@
+---
+title: "Diablo 4 - Season 16 Index"
+description: "Master index for Season 16 (Season of Tyrael's Gambit) — patch 3.3.0: War Plans Tactics, Tyrael's Boons, Horadric items, the Helltide rework, Hell's Legacy carry-forward, and the class rebalance."
+tags:
+  - diablo4
+  - season16
+  - index
+  - moc
+season: 16
+expansion: Lord of Hatred
+publish: true
+draft: true
+date: 2026-11-29
+last_refreshed: 2026-11-29
+sources_checked: [Blizzard News 3.3.0 patch notes 24316980, Blizzard News S16 announcement 24316979]
+---
+
+> [!d4-hero] D4 Season 16 Notes
+> Season of Tyrael's Gambit · Lord of Hatred · Launches December 1, 2026 18:30 CET (9:30 a.m. PT) · patch 3.3.0, build 74415
+> ← [[D4 Vault Home]]
+
+> [!warning] Written 36 hours before launch
+> Every number here comes from Blizzard's published 3.3.0 notes and the season announcement. Nothing has been verified in-game. The notes are dated December 1 but were published ahead of release — the live build on 2026-11-29 is reported as 3.2.4, not 3.3.0.
+
+## Patch identity
+
+| Item | Value |
+|---|---|
+| Season | 16 — **Season of Tyrael's Gambit** |
+| Patch / build | **3.3.0, Build #74415** (all platforms), dated December 1, 2026 |
+| Launch | **December 1, 2026, 9:30 a.m. PT = 18:30 CET** |
+| Pre-download | November 30, 2026, 10 a.m. PT — Battle.net, Xbox, PlayStation |
+| Expansion | Lord of Hatred. Part of the season is expansion-free: Tyrael's Boons is Seasonal-only and explicitly does not require Lord of Hatred |
+| Notes locations | Standing article `news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes` · season mechanics live in the announcement `…/24316979/` |
+
+## Build & Character
+
+- [[Seasons/Season 16 - Tyrael's Gambit/Build & Character/Reference - Season 16 Class Changes 3.3.0|Reference - Season 16 Class Changes 3.3.0]] — all eight classes quantified, before→after, one table per class; the Druid tag/Resolve restructure; gear, Aspects, Uniques and Talisman deltas; the damaged lines in Blizzard's own text *(mixed)*
+
+## Endgame Systems
+
+- [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Reference - Season 16 Systems & War Plans|Reference - Season 16 Systems & War Plans]] — War Plans Tactics and Tyrael's Boons, Marks of Wisdom, every retuned activity-tree node, the Helltide schedule, and what carried forward from Season 15 *(mixed)*
+
+## Loot & Economy
+
+- [[Seasons/Season 16 - Tyrael's Gambit/Loot & Economy/Reference - Season 16 Horadric Items & Cube|Reference - Season 16 Horadric Items & Cube]] — what Horadric items are, the Transmutation recipe, the Armor/Weapon affix split, all eight classes' Seal rewrites, and the Damage Reduction fix that ended PTR's 100%-DR Barbarian *(mixed)*
+
+---
+
+## Quick Reference: What's New in Season 16
+
+| System | Change |
+|---|---|
+| **Dual Reaper** | The Fractured Reaper joins the Corrupted Reaper, merging abilities rather than fighting alongside. After the seasonal questline they can be fought as a Lair Boss pair in **Zarbinzet** — Blizzard frames them as a Mythic source, particularly at the highest Torment levels |
+| **War Plans Tactics** | New meta-progression tree, Eternal and Seasonal, requires Lord of Hatred. Earn points from War Plans activities, spend up to 3 per Activity node to raise how often that activity is offered; 1 point in Helltides or Nightmare Dungeons also opens a Greater Helltide / Escalation Dungeon choice. Reward nodes work the same way. Respec with **Marks of Wisdom**, capped at 20 |
+| **Tyrael's Boons** | Season-only tree to tailor non-combat progression. Four paths, up to 4 of 6 nodes each, all four paths selectable. Respec costs 5,000,000 Gold per point — Gold precisely because expansion-free players cannot earn Marks of Wisdom |
+| **Horadric Items** | New Legendary class from the Úllo Sar. Jewellery affix = **+1 set-bonus count** for one Talisman set, and unlike Seal of the Diamond Mind you need only 1 charm equipped to get that 2-piece. Armour and weapon affixes add effects that switch on at a 2-piece minimum |
+| **Helltides** | One Helltide is always up in the original zones on the hour; a second is always up in Nahantu or Skovos, offset 30 minutes. Aberrant Cinders no longer reset between Helltides — cap **3,000 → 5,000**. Chests improved and now open instantly |
+| **Hell's Legacy carry-forward** | Prime Evil Council is permanent in Uber Tristram (no summon materials, but each player needs their own Wirt's Lucky Coin for the Hoard chest). S15 capstone dungeons return at Torment 10+, monsters tuned to Torment 13. Large Waking Nightmares return **only** via Chronicle of Nightmares keys. Legacy Uniques, Annihilus Seal and Hellfire Torch stay |
+| **Season rewards** | Nine ranks: up to 11 Skill Points, 42 Paragon Points, 13 Resplendent Sparks, 5 Mythic Unique Journey Caches. Five Urns: Tyrael's Blessing, Reclamation, Ancestral Whispers, Masterworking, Glyphs |
+| **Class rebalance** | Druid carries the largest design change (tag inheritance removed, Earth→Fortify and Bear→Resolve split, Overpower replacing Resolve on several upgrades). Warlock carries the largest numeric pass. Sorcerer's Incinerate is reworked around a new *Intensity* term |
+
+## What no source covers yet
+
+- **A leveling route.** Nothing in either Blizzard page describes one, and no community route exists pre-launch. Do not expect a 1–70 note here until one is measured.
+- **A tier list.** Day-1 lists appear after launch. Anything claiming to rank S16 builds before December 1 is extrapolation.
+- **Patches 3.2.2 through 3.2.4.** The vault's Season 15 record is 3.2.1. Three patches have landed since and are not documented here.
+- Whether **Horadric Transmutation** accepts Crafted, Mythic or already-modded items — the notes state only that affix re-roll does not function with jewellery.
+
+## Previous Season
+
+- [[Seasons/Season 15 - Hell's Legacy/index|Season 15 — Hell's Legacy]] — September 15 to December 1, 2026
+
+## External Resources
+
+- [Blizzard D4 Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes) — official, current
+- [Maxroll D4](https://maxroll.gg/d4/) — Top-tier resource, actively updated
+- [Icy Veins D4](https://www.icy-veins.com/d4/) — Deep guides, system overviews
+- [Wowhead D4](https://www.wowhead.com/diablo-4/) — Database & quick references
+- [d4builds.gg](https://d4builds.gg/) — Community build planner
