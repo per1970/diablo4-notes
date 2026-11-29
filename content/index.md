@@ -16,13 +16,11 @@ aliases:
 
 ## Current Season
 
-- **[[Seasons/Season 16 - Tyrael's Gambit/index|Season 16 — Tyrael's Gambit]]** *(December 1, 2026 — present; launches 18:30 CET)*
-  - Dual Reaper, War Plans Tactics, Tyrael's Boons, Horadric items, Helltide schedule rework
+- **[[Seasons/Season 15 - Hell's Legacy/index|Season 15 — Hell's Legacy]]** *(September 15 — December 1, 2026)*
+  - Prime Evils, Soul Splinters, Waking Nightmares, Rebirth, Legacy Uniques, Horadric Post
 
 ## Archived Seasons
 
-- **[[Seasons/Season 15 - Hell's Legacy/index|Season 15 — Hell's Legacy]]** *(September 15 — December 1, 2026)*
-  - Prime Evils, Soul Splinters, Waking Nightmares, Rebirth, Legacy Uniques, Horadric Post
 - **[[Seasons/Season 14 - Death Awakening/index|Season 14 — Death Awakening]]** *(June 30 — September 2026)*
   - Builds, War Plans, leveling routes, Pandemonium Ruptures, Corrupted Reaper
 - **[[Seasons/Season 13 - Reckoning/index|Season 13 — Reckoning]]** *(April 27 — July 2026)*
