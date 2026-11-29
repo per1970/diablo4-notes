@@ -11,6 +11,17 @@ date: 2026-09-16
 
 # Vault Changelog
 
+## 2026-11-29
+
+- **Added:** Season 16 folder scaffold (`Seasons/Season 16 - Tyrael's Gambit/`) with hub index — Season of Tyrael's Gambit, patch 3.3.0 build 74415, launches 2026-12-01 18:30 CET (9:30 a.m. PT), pre-download Nov 30. S15 rolled to Previous Season.
+- **Added:** Reference - Season 16 Class Changes 3.3.0 (all eight classes before→after; Druid tag-inheritance removal and the Resolve/Fortify split; gear, Aspect, Unique and Talisman deltas; seven damaged lines in Blizzard's own text flagged rather than repaired)
+- **Added:** Reference - Season 16 Horadric Items & Cube (Horadric Transmutation at 5 Set Charms, the Armor/Weapon affix split, fourteen Seal rewrites across seven classes, five set-fragment rewrites, and the additive→inverse-multiplicative Damage Reduction change that ended PTR's 100%-DR Barbarian)
+- **Added:** Reference - Season 16 Systems & War Plans (War Plans Tactics, Tyrael's Boons, Marks of Wisdom, every retuned Lair Boss / Undercity / Pit / Whisper node, the Helltide schedule rebuild, Season 15 carry-forward, seasonal ranks)
+- **Updated:** Root `index.md` — Current Season points at Season 16; Season 15 moved to Archived with its close date
+- **Updated:** `~/.hermes/scripts/d4/schema.json` — `current_season` 15 → 16 (machine contract only; publishes nothing)
+- **Note:** All four Season 16 notes ship with `draft: true`. They were written ~36 hours before launch from Blizzard's published notes; nothing is verified in-game, and every note carries `confidence: mixed` for that reason.
+- **Note:** The vault's Season 15 record stops at 3.2.1. The live build on 2026-11-29 is reported as 3.2.4, so patches 3.2.2 through 3.2.4 are undocumented here.
+
 ## 2026-09-16
 
 - **Added:** Season 15 folder scaffold (`Seasons/Season 15 - Hell's Legacy/`) with a hub index — Season of Hell's Legacy, patch 3.2.1 build 73552, launched 2026-09-15. S14 rolled to Previous Season.
