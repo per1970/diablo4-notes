@@ -1,6 +1,6 @@
 ---
-title: "Reference - Season 16 Horadric Items & Cube"
-description: "Horadric items in Diablo IV patch 3.3.0 (Season 16) — what the new Legendary class does, the Horadric Transmutation recipe, the Armor/Weapon affix split, every class's rewritten Seal affix, and the Damage Reduction fix that ended PTR's 100%-DR Barbarian."
+title: Reference - Season 16 Horadric Items & Cube
+description: Horadric items in Diablo IV patch 3.3.0 (Season 16) — what the new Legendary class does, the Horadric Transmutation recipe, the Armor/Weapon affix split, every class's rewritten Seal affix, and the Damage Reduction fix that ended PTR's 100%-DR Barbarian.
 tags:
   - diablo4
   - season16
@@ -10,11 +10,13 @@ tags:
 season: 16
 expansion: Lord of Hatred
 publish: true
-draft: true
+draft: false
 date: 2026-11-29
 last_refreshed: 2026-11-29
 confidence: mixed
-sources_checked: [Blizzard News 3.3.0 patch notes (text supplied 2026-11-29), Blizzard News S16 announcement 24316979 (fetched 2026-11-29)]
+sources_checked:
+  - Blizzard News 3.3.0 patch notes (text supplied 2026-11-29)
+  - Blizzard News S16 announcement 24316979 (fetched 2026-11-29)
 ---
 
 > [!info] Horadric items — the season's gear system

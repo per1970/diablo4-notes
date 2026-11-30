@@ -1,5 +1,5 @@
 ---
-title: "Diablo 4 - Season 16 Index"
+title: Diablo 4 - Season 16 Index
 description: "Master index for Season 16 (Season of Tyrael's Gambit) — patch 3.3.0: War Plans Tactics, Tyrael's Boons, Horadric items, the Helltide rework, Hell's Legacy carry-forward, and the class rebalance."
 tags:
   - diablo4
@@ -9,10 +9,12 @@ tags:
 season: 16
 expansion: Lord of Hatred
 publish: true
-draft: true
+draft: false
 date: 2026-11-29
 last_refreshed: 2026-11-29
-sources_checked: [Blizzard News 3.3.0 patch notes 24316980, Blizzard News S16 announcement 24316979]
+sources_checked:
+  - Blizzard News 3.3.0 patch notes 24316980
+  - Blizzard News S16 announcement 24316979
 ---
 
 > [!d4-hero] D4 Season 16 Notes

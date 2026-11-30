@@ -1,6 +1,6 @@
 ---
-title: "Reference - Season 16 Class Changes 3.3.0"
-description: "Every class change in Diablo IV patch 3.3.0, build 74415 (Season 16, December 1 2026) — skills, paragon, aspects, uniques and Talisman sets for all eight classes, the Druid tag and Resolve restructure, cross-class gear deltas, and the lines Blizzard's own text damages."
+title: Reference - Season 16 Class Changes 3.3.0
+description: Every class change in Diablo IV patch 3.3.0, build 74415 (Season 16, December 1 2026) — skills, paragon, aspects, uniques and Talisman sets for all eight classes, the Druid tag and Resolve restructure, cross-class gear deltas, and the lines Blizzard's own text damages.
 tags:
   - diablo4
   - season16
@@ -11,11 +11,13 @@ tags:
 season: 16
 expansion: Lord of Hatred
 publish: true
-draft: true
+draft: false
 date: 2026-11-29
 last_refreshed: 2026-11-29
 confidence: mixed
-sources_checked: [Blizzard News 3.3.0 patch notes (text supplied 2026-11-29), Blizzard News S16 announcement 24316979 (fetched 2026-11-29)]
+sources_checked:
+  - Blizzard News 3.3.0 patch notes (text supplied 2026-11-29)
+  - Blizzard News S16 announcement 24316979 (fetched 2026-11-29)
 ---
 
 > [!info] Patch 3.3.0, build 74415 — Season 16 launch notes

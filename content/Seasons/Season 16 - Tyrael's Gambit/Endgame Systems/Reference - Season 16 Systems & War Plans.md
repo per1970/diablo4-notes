@@ -1,6 +1,6 @@
 ---
-title: "Reference - Season 16 Systems & War Plans"
-description: "Diablo IV patch 3.3.0 systems for Season 16 (Tyrael's Gambit) — War Plans Tactics and Tyrael's Boons, Marks of Wisdom, every retuned Lair Boss, Undercity, Pit and Whisper node, the Helltide schedule rework, and what carried forward from Season of Hell's Legacy."
+title: Reference - Season 16 Systems & War Plans
+description: Diablo IV patch 3.3.0 systems for Season 16 (Tyrael's Gambit) — War Plans Tactics and Tyrael's Boons, Marks of Wisdom, every retuned Lair Boss, Undercity, Pit and Whisper node, the Helltide schedule rework, and what carried forward from Season of Hell's Legacy.
 tags:
   - diablo4
   - season16
@@ -10,11 +10,13 @@ tags:
 season: 16
 expansion: Lord of Hatred
 publish: true
-draft: true
+draft: false
 date: 2026-11-29
 last_refreshed: 2026-11-29
 confidence: mixed
-sources_checked: [Blizzard News 3.3.0 patch notes (text supplied 2026-11-29), Blizzard News S16 announcement 24316979 (fetched 2026-11-29)]
+sources_checked:
+  - Blizzard News 3.3.0 patch notes (text supplied 2026-11-29)
+  - Blizzard News S16 announcement 24316979 (fetched 2026-11-29)
 ---
 
 > [!info] Two new War Plans trees, a Helltide schedule rewrite, and Season 15's bosses made permanent
