@@ -11,6 +11,11 @@ date: 2026-09-16
 
 # Vault Changelog
 
+## 2026-11-30
+
+- **Added:** Guide - Season 16 Leveling 1-70 (three War Plans paths to 70 from Cliptis's 2026-11-30 video and the two guides dated 2026-11-29 — War Plans, Helltide Maggots, Undercity Jade Epiphany — plus the expansion-free fallback, the chest-XP rule that reconciles the guides, the level-70 Pit gate, and six claims left marked unresolved)
+- **Published:** cleared `draft: true` on the leveling note and linked it from the Season 16 hub; the hub's "no leveling route exists" line replaced with the pre-launch caveat.
+
 ## 2026-11-29
 
 - **Added:** Season 16 folder scaffold (`Seasons/Season 16 - Tyrael's Gambit/`) with hub index — Season of Tyrael's Gambit, patch 3.3.0 build 74415, launches 2026-12-01 18:30 CET (9:30 a.m. PT), pre-download Nov 30. S15 rolled to Previous Season.

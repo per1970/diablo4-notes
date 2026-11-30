@@ -1,6 +1,6 @@
 ---
 title: Guide - Season 16 Leveling 1-70
-description: "Three Season 16 leveling paths to 70 for Lord of Hatred owners — War Plans, Helltide Maggots and Undercity Jade Epiphany — the expansion-free fallback, difficulty and gate timings, the chest-XP rule that reconciles the guides, and what the capstone table cannot yet support."
+description: Three Season 16 leveling paths to 70 for Lord of Hatred owners — War Plans, Helltide Maggots and Undercity Jade Epiphany — the expansion-free fallback, difficulty and gate timings, the chest-XP rule that reconciles the guides, and what the capstone table cannot yet support.
 tags:
   - diablo4
   - season16
@@ -13,7 +13,7 @@ tags:
 season: 16
 expansion: Lord of Hatred
 publish: true
-draft: true
+draft: false
 date: 2026-11-30
 confidence: mixed
 last_refreshed: 2026-11-30

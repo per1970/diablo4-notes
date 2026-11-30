@@ -11,7 +11,7 @@ expansion: Lord of Hatred
 publish: true
 draft: false
 date: 2026-11-29
-last_refreshed: 2026-11-29
+last_refreshed: 2026-11-30
 sources_checked:
   - Blizzard News 3.3.0 patch notes 24316980
   - Blizzard News S16 announcement 24316979
@@ -38,6 +38,7 @@ sources_checked:
 ## Build & Character
 
 - [[Seasons/Season 16 - Tyrael's Gambit/Build & Character/Reference - Season 16 Class Changes 3.3.0|Reference - Season 16 Class Changes 3.3.0]] — all eight classes quantified, before→after, one table per class; the Druid tag/Resolve restructure; gear, Aspects, Uniques and Talisman deltas; the damaged lines in Blizzard's own text *(mixed)*
+- [[Seasons/Season 16 - Tyrael's Gambit/Build & Character/Guide - Season 16 Leveling 1-70|Guide - Season 16 Leveling 1-70]] — three War Plans-based paths to 70 (War Plans, Helltide Maggots, Undercity Jade Epiphany), the expansion-free fallback, difficulty and gate timings, the chest-XP rule, and the capstone table flagged as unverified *(mixed)*
 
 ## Endgame Systems
 
@@ -64,7 +65,7 @@ sources_checked:
 
 ## What no source covers yet
 
-- **A leveling route.** Nothing in either Blizzard page describes one, and no community route exists pre-launch. Do not expect a 1–70 note here until one is measured.
+- **A measured leveling route.** The 1–70 note now on this hub is a **pre-launch plan**, assembled from guides dated 29–30 November 2026 plus the 3.3.0 notes — not from a live run. Six claims in it stay marked unresolved: starting difficulty, capstone skill points, which of the three paths is fastest, the Helltide five-minute gap, two caption-derived node names, and the Undercity node count.
 - **A tier list.** Day-1 lists appear after launch. Anything claiming to rank S16 builds before December 1 is extrapolation.
 - **Patches 3.2.2 through 3.2.4.** The vault's Season 15 record is 3.2.1. Three patches have landed since and are not documented here.
 - Whether **Horadric Transmutation** accepts Crafted, Mythic or already-modded items — the notes state only that affix re-roll does not function with jewellery.
