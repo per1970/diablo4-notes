@@ -21,6 +21,7 @@ const config: QuartzConfig = {
       "Templates",
       ".obsidian",
       "**/*.canvas",
+      "**/*.base",
     ],
     defaultDateType: "modified",
     theme: {

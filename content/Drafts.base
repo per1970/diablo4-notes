@@ -1,0 +1,40 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+properties:
+  file.name:
+    displayName: Note
+  file.folder:
+    displayName: Folder
+  note.date:
+    displayName: Published
+  note.last_refreshed:
+    displayName: Refreshed
+  note.confidence:
+    displayName: Confidence
+  note.season:
+    displayName: Season
+views:
+  - type: table
+    name: Drafts
+    filters:
+      and:
+        - 'draft == true'
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - note.date
+      - note.last_refreshed
+      - note.confidence
+      - note.season
+  - type: table
+    name: Cleared - publishes on next push
+    filters:
+      and:
+        - 'draft == false'
+    order:
+      - file.name
+      - file.folder
+      - note.date
