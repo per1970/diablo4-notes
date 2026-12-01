@@ -1,6 +1,6 @@
 ---
 title: Reference - Season 16 Systems & War Plans
-description: Diablo IV patch 3.3.0 systems for Season 16 (Tyrael's Gambit) — War Plans Tactics and Tyrael's Boons, Marks of Wisdom, every retuned Lair Boss, Undercity, Pit and Whisper node, the Helltide schedule rework, and what carried forward from Season of Hell's Legacy.
+description: Diablo IV patch 3.3.0 systems for Season 16 (Tyrael's Gambit) — War Plans Tactics and Tyrael's Boons, Marks of Wisdom, the full seven-tier node layout for all six activity trees, every retuned Lair Boss, Undercity, Pit and Whisper node, the Helltide schedule rework, and what carried forward from Season of Hell's Legacy.
 tags:
   - diablo4
   - season16
@@ -12,11 +12,12 @@ expansion: Lord of Hatred
 publish: true
 draft: false
 date: 2026-11-29
-last_refreshed: 2026-11-29
+last_refreshed: 2026-12-01
 confidence: mixed
 sources_checked:
   - Blizzard News 3.3.0 patch notes (text supplied 2026-11-29)
   - Blizzard News S16 announcement 24316979 (fetched 2026-11-29)
+  - wudijo — Season 16 compendium sheet, S16 War Plans tab (updated 2026-11-29)
 ---
 
 > [!info] Two new War Plans trees, a Helltide schedule rewrite, and Season 15's bosses made permanent
@@ -82,6 +83,45 @@ Respec applies to War Plans Tactics and all Activity trees — **except Tyrael's
 | Trash for Treasure | Cheaper Alchemist Transmuting, better Forgotten Souls, Obducite and Scroll of Restoration or Salvage drop rates. The last node makes **salvaging Ancestral items able to grant a Scroll of Restoration**, and unlocks the Cube recipe **Greater Temper** — upgrading a Tempered affix to a Greater Affix |
 
 ## Retuned War Plans nodes
+
+### Where each node sits
+
+The patch notes say only what *changed*. This is the layout: one row per point spent, giving the reward node unlocked at that tier and the node sitting at that tier in each of the six activity trees. From wudijo's post-launch tree table (2026-11-29).
+
+| Point | Reward | NMD | Helltide | Undercity | Lair Boss | Hordes | Pit |
+|---|---|---|---|---|---|---|---|
+| **1** | Tree of Plenty | Dread Revival | Hellmouth | **Jade Epiphany** | Two by Two | Method and Madness | Choron's Haste |
+| **2** | Wisdom of Whispers | Recurring Nightmare | Writhe and Rot | Endless Swarm | Out of the Cold | Total Chaos | Heart of Stone |
+| **3** | Chaotic Fervor | Branching Pathways | Wretched Vermin | Unfortunate Souls | Dog of Astaroth | Bedlam | Choron's Blessing |
+| **4** | Grim Retribution | Waking Spoils | Fall of the Fell | Gutter Filth | Exotic Armory | Exalted Council | Cursed Merchant |
+| **5** | Resplendent Favor | Gauntlet | Hell's Prize | Last Gasp | Lair of Runes | Council Coffers | Choron's Wager |
+| **6** | Colossal Foe | Fearless Conviction | Ashes to Ashes | Initiative | Lair of Plenty | Impending Doom | Pit Butcher |
+| **7** | Fortune or Famine | Nemesis | Tainted Shrines | Pathfinder | Grigoire's Gambit | The Black Pact | Cursed Offerings |
+
+**Jade Epiphany is the first Undercity point** — that is the whole leveling route in [[Guide - Season 16 Leveling 1-70|Season 16 Leveling 1-70]], and the reason one point is enough to switch Undercity on.
+
+> [!question] Where the sheet's layout disagrees with the patch notes
+> The notes swap **Last Gasp ↔ Finely Tuned** and **Initiative ↔ Pathfinder** in the Undercity tree. The sheet's Undercity column shows Last Gasp at 5, Initiative at 6 and Pathfinder at 7 — consistent for the second swap, but **Finely Tuned does not appear anywhere in the column**. Either the tree has more than seven nodes, or the sheet lists only the ones its author uses. Verify node count in game before budgeting points on the swap.
+
+#### Per-tree reading of the layout
+
+> [!info] Column attribution is a reading, not a certainty
+> These notes were a single spreadsheet row, flattened on export. The content makes the tree obvious in every case except the first two; treat the attachment as likely rather than certain.
+
+- **NMD** — replace yellow nodes with the left side for roots farming. Not expected to be good unless you buy a lot of Roots or a bonus cache event is live.
+- **Helltide** — the right side is the goblin-friendly path.
+- **Undercity** — spec left if you do not farm Helltides much. With giga Gold and Souls, put points into **Cabochon Merchant for one run** to buy Gems in bulk. With no Tributes at all, or if you spam Undercity for XP, swap **Pathfinder → Trials and Tributes** for free chests.
+- **Lair Boss** — orange nodes only if you actually farm bosses. Adjust the yellow nodes (or all of them) to your main content. **This is the tree that gets respecced most.**
+- **Hordes** — farming 10-wave Hordes with a known strategy, take **Reign in Hell + Infernal Hoard**, and pick up **Infernal Deception** on the Lair Boss tree if Hordes are your main.
+- **Pit** — **Butcher** can be swapped for **Damned Thieves** for consistency. **Cursed Offerings** can wait until you push glyphs to 150; stack Artificer's Stones until then.
+
+#### What the sheet adds beyond the patch notes
+
+- **Lair Boss, Exotic Armory:** the second chest drops an extra **Generic** Unique — a pool of ~**25–35** depending on class. The notes say "one extra Unique, always Generic"; the size of the pool is new.
+- **Belial in Hordes:** **guaranteed at 10 waves**, **60% at 6** — which is the patch note's "10% per completed Wave" stated as a table.
+- **Undercity:** a large buff for fast builds from **Initiative/timer stacking** on full clears — the author is unsure of the cap, writing "up to 12 Attunement max?"
+- **Whisper:** **Fortune or Famine can now combine with more XP orbs**, not just be a cache upgrade.
+- **Pit:** the XP turn-in is still "omega long" — the author's words, and a reason not to build a farm around it.
 
 ### Cross-tree rules
 
@@ -203,6 +243,7 @@ Twenty-six listed. The ones with farm or economy consequences:
 
 - [Blizzard News — Diablo IV Patch Notes, 3.3.0 Build #74415](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes) — Season Updates, War Plans and activity-tree nodes, Helltides, gameplay, UI, bug fixes
 - [Blizzard News — Advance the War Against Death in Season of Tyrael's Gambit](https://news.blizzard.com/en-us/article/24316979/advance-the-war-against-death-in-season-of-tyraels-gambit) — Dual Reaper, War Plans Tactics, Tyrael's Boons, Hell's Legacy carry-forward, seasonal ranks, launch timing
+- [wudijo — "wudijo Diablo 4 Season 16" compendium sheet](https://docs.google.com/spreadsheets/d/1swFP2MNb1qkdnNA9hEYEskUCi22hoAbvskYAOi867Cw/edit?gid=1896682610) (public link, **updated 2026-11-29**; read via XLSX export) — tab `S16 War Plans`: the seven-tier node layout for all six activity trees and the reward nodes, plus the per-tree respec advice. Written after the author had the 3.3.0 build, so its layout supersedes anything derived from the PTR text
 
 ---
 
