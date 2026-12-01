@@ -43,6 +43,7 @@ sources_checked:
 ## Endgame Systems
 
 - [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Reference - Season 16 Systems & War Plans|Reference - Season 16 Systems & War Plans]] — War Plans Tactics and Tyrael's Boons, Marks of Wisdom, every retuned activity-tree node, the Helltide schedule, and what carried forward from Season 15 *(mixed)*
+- [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Reference - Season 16 Paragon Farming|Reference - Season 16 Paragon Farming]] — paragon XP/h for Undercity against Hellwyrm farming, what Paragon 300 costs in hours, Hellwyrm spawn rules, per-zone spot density, and the +100% kill-XP boon *(mixed)*
 
 ## Loot & Economy
 
@@ -65,7 +66,7 @@ sources_checked:
 
 ## What no source covers yet
 
-- **A measured leveling route.** The 1–70 note now on this hub is a **pre-launch plan**, assembled from guides dated 29–30 November 2026 plus the 3.3.0 notes — not from a live run. Six claims in it stay marked unresolved: starting difficulty, capstone skill points, which of the three paths is fastest, the Helltide five-minute gap, two caption-derived node names, and the Undercity node count.
+- **A measured leveling route.** The 1–70 note now on this hub is a **pre-launch plan**, assembled from guides dated 29–30 November 2026 plus the 3.3.0 notes — not from a live run. Nine claims in it stay marked unresolved, including starting difficulty, capstone skill points, which of the three routes is fastest, and the Helltide node order. The two caption-derived node names and the Undercity node count were settled on 2026-12-01.
 - **A tier list.** Day-1 lists appear after launch. Anything claiming to rank S16 builds before December 1 is extrapolation.
 - **Patches 3.2.2 through 3.2.4.** The vault's Season 15 record is 3.2.1. Three patches have landed since and are not documented here.
 - Whether **Horadric Transmutation** accepts Crafted, Mythic or already-modded items — the notes state only that affix re-roll does not function with jewellery.

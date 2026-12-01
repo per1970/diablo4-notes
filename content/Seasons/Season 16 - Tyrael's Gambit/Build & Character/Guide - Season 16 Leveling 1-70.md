@@ -151,7 +151,7 @@ A permanent account unlock (the Lucky / Luckier / Luckiest Coin questline) that 
 | every level-up | **Walk the Temis vendor row** — it restocks each level, and it is the real source of weapon upgrades on an Undercity run |
 | 30–60 | First **Capstone Dungeon** on Hard · continue Helltide, Whispers, NMD · Strongholds are decent XP but weak if you own Lord of Hatred, where the three paths beat them |
 | 60–70 | Move to **Expert or Penitent** · NMD for Aspects · Pits for Aspects and glyph levels · refresh gems and Runes · second Capstone on Penitent |
-| 70 | Paragon opens. **Clear Pit Tier 10 to unlock Torment 1** · farm Ancestrals from Hordes when keys drop · target-farm Uniques for the build |
+| 70 | Paragon opens — see [[Reference - Season 16 Paragon Farming|Season 16 Paragon Farming]] for rates. **Clear Pit Tier 10 to unlock Torment 1** · farm Ancestrals from Hordes when keys drop · target-farm Uniques for the build |
 
 ## Difficulty and gates
 
@@ -222,4 +222,4 @@ Applies to every class and every path:
 
 ---
 
-*Cross-links: [[Seasons/Season 16 - Tyrael's Gambit/index|Season 16 Index]] · [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Reference - Season 16 Systems & War Plans|Season 16 Systems & War Plans]] · [[Seasons/Season 15 - Hell's Legacy/Build & Character/Guide - Season 15 Leveling 1-70|Season 15 Leveling 1-70]] · [[Mechanics/Nightmare Dungeon Affixes|Nightmare Dungeon Affixes]]*
+*Cross-links: [[Seasons/Season 16 - Tyrael's Gambit/index|Season 16 Index]] · [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Reference - Season 16 Systems & War Plans|Season 16 Systems & War Plans]] · [[Reference - Season 16 Paragon Farming|Season 16 Paragon Farming]] · [[Seasons/Season 15 - Hell's Legacy/Build & Character/Guide - Season 15 Leveling 1-70|Season 15 Leveling 1-70]] · [[Mechanics/Nightmare Dungeon Affixes|Nightmare Dungeon Affixes]]*
