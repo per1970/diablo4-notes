@@ -48,6 +48,7 @@ sources_checked:
 ## Loot & Economy
 
 - [[Seasons/Season 16 - Tyrael's Gambit/Loot & Economy/Reference - Season 16 Horadric Items & Cube|Reference - Season 16 Horadric Items & Cube]] — what Horadric items are, the Transmutation recipe, the Armor/Weapon affix split, all eight classes' Seal rewrites, and the Damage Reduction fix that ended PTR's 100%-DR Barbarian *(mixed)*
+- [[Seasons/Season 16 - Tyrael's Gambit/Loot & Economy/Reference - Season 16 Farming Sources|Reference - Season 16 Farming Sources]] — where every material, currency, gem, seal, charm, rune and target-farmable Unique comes from, importance-ordered per resource; the escalation ×2/×3/×4 loot multipliers and the Corrupted Roots zone map *(mixed)*
 
 ---
 
