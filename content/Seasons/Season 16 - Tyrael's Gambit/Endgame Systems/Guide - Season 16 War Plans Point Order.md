@@ -10,7 +10,7 @@ tags:
 season: 16
 expansion: Lord of Hatred
 publish: true
-draft: true
+draft: false
 date: 2026-12-01
 last_refreshed: 2026-12-01
 confidence: speculation
