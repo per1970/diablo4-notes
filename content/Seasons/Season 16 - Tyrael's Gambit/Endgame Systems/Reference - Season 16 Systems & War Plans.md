@@ -18,6 +18,7 @@ sources_checked:
   - Blizzard News 3.3.0 patch notes (text supplied 2026-11-29)
   - Blizzard News S16 announcement 24316979 (fetched 2026-11-29)
   - wudijo — Season 16 compendium sheet, S16 War Plans tab (updated 2026-11-29)
+  - Rob2628 — Season 16 War Plans point order (uploaded 2026-12-01) — node names absent from the tier table
 ---
 
 > [!info] Two new War Plans trees, a Helltide schedule rewrite, and Season 15's bosses made permanent
@@ -99,6 +100,9 @@ The patch notes say only what *changed*. This is the layout: one row per point s
 | **7** | Fortune or Famine | Nemesis | Tainted Shrines | Pathfinder | Grigoire's Gambit | The Black Pact | Cursed Offerings |
 
 **Jade Epiphany is the first Undercity point** — that is the whole leveling route in [[Guide - Season 16 Leveling 1-70|Season 16 Leveling 1-70]], and the reason one point is enough to switch Undercity on.
+
+> [!warning] This is one node per tier, not the whole tree
+> Each column lists the node wudijo's sheet uses at that tier. Branches are omitted, so a tree holding more than seven nodes will show only seven. Rob2628's launch-day order (2026-12-01) names nodes this table does not contain: **Bursting Brood** at Helltide tier 3, **Undying Embers** and a 666-Cinder chest node he calls "health price" (almost certainly **Hell's Prize**, tier 5 here), and **Greater Nemesis** / **Ultimate Nemesis** on the Lair Boss tree. Do not budget points off this table alone — open the tree in game first. See [[Guide - Season 16 War Plans Point Order]].
 
 > [!question] Where the sheet's layout disagrees with the patch notes
 > The notes swap **Last Gasp ↔ Finely Tuned** and **Initiative ↔ Pathfinder** in the Undercity tree. The sheet's Undercity column shows Last Gasp at 5, Initiative at 6 and Pathfinder at 7 — consistent for the second swap, but **Finely Tuned does not appear anywhere in the column**. Either the tree has more than seven nodes, or the sheet lists only the ones its author uses. Verify node count in game before budgeting points on the swap.
@@ -185,6 +189,9 @@ New pathing connections between nodes: Grigoire's Gambit ↔ Children of Zir · 
 | Cinders | **Aberrant Cinders no longer reset** when a Helltide ends. Instead they cap — at the cap you earn nothing until you spend, and Cinders stop appearing on the ground |
 | Cinder cap | **3,000 → 5,000** (stated as a PTR change) |
 | Chests | Overall loot quality improved; chests now **open instantly** instead of requiring a channel |
+
+> [!question] Does dying still cost Cinders?
+> The notes state only that Cinders no longer reset **between** Helltides and that the cap rose **3,000 → 5,000**. They say nothing about death. Rob2628 (2026-12-01) states that dying still wipes them and that the **Undying Embers** node is what prevents the loss. Unverified in both directions — one Helltide death with and without the node settles it. See [[Guide - Season 16 War Plans Point Order]].
 
 ## Seasonal ranks and blessings
 
