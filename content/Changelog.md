@@ -11,6 +11,15 @@ date: 2026-09-16
 
 # Vault Changelog
 
+## 2026-12-01
+
+- **Added:** Reference - Season 16 Paragon Farming (`draft: true`) — paragon XP/h for Undercity (~1.5–2 b/h) against Hellwyrm farming (~1–1.5 b/h), the P279/P300 totals (29 b / 58 b, so the last 21 levels are half the grind), Hellwyrm spawn rules (fixed spots, 50%+ threat, 10 s global cooldown, no despawn while solo), per-zone spot density, and why Season 16's +100% kill-XP boon is not Season 15's splinter.
+- **Updated:** Guide - Season 16 Leveling 1-70 — re-ranked the three routes on wudijo's target times (Undercity 1.5–2.5 h, War Plans XP 2.5–3 h, Hellwyrm 2–3 h), added the XP-globe rule as its own section, replaced the four-node Undercity unlock with the measured three-run/one-point version, added the gold-and-vendors and Lucky Coin sections, and quantified the Normal→Hard jump at +75% XP.
+- **Updated:** Guide - Season 16 Leveling 1-70 — three corrections against the previous text: Jade Epiphany costs **1** War Plans point, not 4; the Hellwyrm route is **demoted** from highest ceiling after wudijo reports the Season 15 nerf; and the two caption-derived node names (`Wretched Vermin`, `Fall of the Fell`) are confirmed in the author's own tree table.
+- **Note:** Both writes rest on one new source pair — wudijo's 2026-11-30 leveling video and his public Season 16 compendium sheet (updated 2026-11-29, read via XLSX export, tabs `S16 LevelingParagon` and `S16 War Plans`). Nothing is verified in-game; Season 16 launches 2026-12-01 18:30 CET, after this batch.
+- **Note:** The paragon note ships as a draft and is therefore unlinked from the hub and from the live leveling note — a live note may not link a draft. It needs an inbound link at the moment its draft flag is cleared.
+- **Note:** wudijo's two sheet tabs contradict each other on Helltide node order (Hellmouth at pick 1 and Wretched Vermin at pick 3 in `S16 War Plans`; "Rank 1: Wretched Vermin" in `S16 LevelingParagon`). Recorded as unresolved in the note rather than guessed.
+
 ## 2026-11-30
 
 - **Added:** Guide - Season 16 Leveling 1-70 (three War Plans paths to 70 from Cliptis's 2026-11-30 video and the two guides dated 2026-11-29 — War Plans, Helltide Maggots, Undercity Jade Epiphany — plus the expansion-free fallback, the chest-XP rule that reconciles the guides, the level-70 Pit gate, and six claims left marked unresolved)
