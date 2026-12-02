@@ -1,6 +1,6 @@
 ---
 title: Reference - Season 16 Systems & War Plans
-description: Diablo IV patch 3.3.0 systems for Season 16 (Tyrael's Gambit) — War Plans Tactics and Tyrael's Boons, Marks of Wisdom, the full seven-tier node layout for all six activity trees, every retuned Lair Boss, Undercity, Pit and Whisper node, the Helltide schedule rework, and what carried forward from Season of Hell's Legacy.
+description: Diablo IV patch 3.3.0 systems for Season 16 (Tyrael's Gambit) — War Plans Tactics and its 12 points, Tyrael's Boons and its 132, Marks of Wisdom, the seven-tier node layout for all six activity trees and how much bigger the real trees are, every retuned Lair Boss, Undercity, Pit and Whisper node, the Helltide schedule and Cinder rework, and what carried forward from Season of Hell's Legacy.
 tags:
   - diablo4
   - season16
@@ -12,13 +12,17 @@ expansion: Lord of Hatred
 publish: true
 draft: false
 date: 2026-11-29
-last_refreshed: 2026-12-01
+last_refreshed: 2026-12-02
 confidence: mixed
 sources_checked:
   - Blizzard News 3.3.0 patch notes (text supplied 2026-11-29)
   - Blizzard News S16 announcement 24316979 (fetched 2026-11-29)
-  - wudijo — Season 16 compendium sheet, S16 War Plans tab (updated 2026-11-29)
+  - wudijo — Season 16 compendium sheet, S16 War Plans tab (updated 2026-11-29; re-dumped 2026-12-02, unchanged)
+  - wudijo — "BEST NEW WAR PLAN SETUPS in Diablo 4 Season 16" (YouTube, 2026-11-28) — per-tree setups, read from transcript
   - Rob2628 — Season 16 War Plans point order (uploaded 2026-12-01) — node names absent from the tier table
+  - d4guides.gg — War Plan Tactics guide (2026-11-25), Tyrael's Boons guide (2026-11-27), War Plans database (patch 3.3.0, Dec 1)
+  - d4guides.gg / timesaver.gg — Helltide death rule and Cinder cap (read 2026-12-02)
+  - Mobalytics — War Plans Complete Guide (updated 2026-12-01)
 ---
 
 > [!info] Two new War Plans trees, a Helltide schedule rewrite, and Season 15's bosses made permanent
@@ -67,14 +71,34 @@ Permanent, on both Eternal and Seasonal realms:
 
 Respec applies to War Plans Tactics and all Activity trees — **except Tyrael's Boons**.
 
+### The 12 points
+
+| Field | Value |
+|---|---|
+| Points | **12 total** — ranks 1–9 award one each, **rank 10 awards three** (Blizzard developer update). Reach rank 10 in "just under 50" completed activities (d4guides, pre-launch estimate, unverified) |
+| Nodes | **18** — 6 activity, 2 add-ons, 10 rewards |
+| Reward nodes | Talisman · Horadric Cube · Activity Key · Salvage · Gem · Gold · Jewelry · Weapon · Armor · **Runes** |
+| Cap per node | 3 points, so 12 points fill exactly **four** nodes |
+
+**The reward pool is shared, so reward nodes dilute each other.** Every extra reward node you take makes the others relatively rarer; activities behave the same way. Six nodes at 2 points each is worse than four at 3 — which is why the advice converges on "two activities you actually farm, two rewards you actually need".
+
+**600% is not a guarantee.** With ten reward types, wudijo reads one node at 3 points as "more than half the time" — the largest single effect in the system, and still not deterministic. Nobody has measured it; ten fresh rolls at rank 7 settles it.
+
+> [!info] Tactics only shapes the offer, it does not change the activity
+> Blizzard's developer update is explicit: the tree *"is just shaping what you see on your playlist selection grid... it's not actually functionally changing the way the activities work at all."* Extra monsters, guaranteed boss Uniques and the Undercity buffs all come from the **activity** trees. Points in Tactics buy you more of an activity, never a better version of it.
+
+Respec cost is likely **1 Mark per refunded point** (d4guides, unconfirmed in game). Since Marks cap at 20 and you keep earning them from completions, holding them is pointless — respec when the goal changes.
+
 ## Tyrael's Boons — new tree, Seasonal only
 
 | Field | Value |
 |---|---|
 | Availability | Seasonal only. **Does not require Lord of Hatred** |
 | Points earned by | Seasonal activities — killing Úllo Sar |
-| Structure | Four paths; choose **up to 4 of 6 nodes** within each path; all four paths can be taken |
-| Respec | **5,000,000 Gold per point** — deliberately Gold, because expansion-free players cannot earn Marks of Wisdom |
+| Structure | Four paths. Each holds an entry node, two 3-rank choice pairs, a capstone, and a **25-rank collector** hanging off the entry — **33 ranks per path, 132 points total** |
+| Reach | A 3-rank node unlocks its successor at **rank 1**, so **4 points reach any capstone**. "Choose up to 4 of 6 nodes" is the early-season shape, not a lifetime cap: past point 24 the collectors keep absorbing points until each is full |
+| Reputation curve | 150 rep for point 1 · 666 for point 4 · 20,000 for point 24 · then **65,000 per point** (d4guides, 3.3.0 values) |
+| Respec | **5,000,000 Gold per point**, town only — deliberately Gold, because expansion-free players cannot earn Marks of Wisdom |
 
 | Path | Effect |
 |---|---|
@@ -82,6 +106,19 @@ Respec applies to War Plans Tactics and all Activity trees — **except Tyrael's
 | Merchant of Mystery | Adds a Torment-difficulty merchant selling valuable caches for Forgotten Souls. The final node **guarantees an Ancestral Archetype Cache in stock**. Item quality, Forgotten Soul costs and Horadric Gem chances all improved |
 | Scent of Gold | More Gold, experience, gem fragments and crafting materials. The last node adds **+50% Legendary find chance** |
 | Trash for Treasure | Cheaper Alchemist Transmuting, better Forgotten Souls, Obducite and Scroll of Restoration or Salvage drop rates. The last node makes **salvaging Ancestral items able to grant a Scroll of Restoration**, and unlocks the Cube recipe **Greater Temper** — upgrading a Tempered affix to a Greater Affix |
+
+### Boons nodes with published numbers
+
+Path membership is only anchored where a path's own description names the effect; the rest is listed by effect and rank count without claiming which quadrant it sits in.
+
+| Node | Ranks | Effect |
+|---|---|---|
+| Legendary Luck | 1 | **+50% Legendary find**, any Torment — the Scent of Gold capstone |
+| Lessons in Victory | 25 | **+4% XP per rank** (→ +100% at 25). Whether it multiplies or adds is unconfirmed |
+| Two for One | 25 | **+1% per rank** chance of a second Purveyor of Curiosities item |
+| Forgotten and Found | 25 | **+1% per rank** Forgotten Souls |
+| Blessed Antiquities | 25 | **+0.4% per rank**; the source does not say of what — fill last |
+| Master Mercer | 1 | Vendor node. Appears in **Temis and Gea Kul**, Torment only |
 
 ## Retuned War Plans nodes
 
@@ -102,7 +139,11 @@ The patch notes say only what *changed*. This is the layout: one row per point s
 **Jade Epiphany is the first Undercity point** — that is the whole leveling route in [[Guide - Season 16 Leveling 1-70|Season 16 Leveling 1-70]], and the reason one point is enough to switch Undercity on.
 
 > [!warning] This is one node per tier, not the whole tree
-> Each column lists the node wudijo's sheet uses at that tier. Branches are omitted, so a tree holding more than seven nodes will show only seven. Rob2628's launch-day order (2026-12-01) names nodes this table does not contain: **Bursting Brood** at Helltide tier 3, **Undying Embers** and a 666-Cinder chest node he calls "health price" (almost certainly **Hell's Prize**, tier 5 here), and **Greater Nemesis** / **Ultimate Nemesis** on the Lair Boss tree. Do not budget points off this table alone — open the tree in game first. See [[Guide - Season 16 War Plans Point Order]].
+> Each column lists the node wudijo's sheet *takes* at that tier. Branches are omitted. The trees are far bigger than seven nodes: the 3.3.0 node data puts the **Helltide tree at 17 nodes and 7 points**, five of them `Exclusive choice` pairs — **Ashes to Ashes ↔ Undying Embers**, **Meat Brothers**, **Infernal Rite**, **Planar Tremors**, **Writhe and Rot** (d4guides database, patch 3.3.0).
+>
+> That places most of the naming gap in Rob2628's launch-day order (2026-12-01). **Undying Embers** is a branch, not a tier. **Hell's Prize** — his "health price" — is confirmed by its own tooltip as the 666-Cinder chest, and sits at tier 5 here. His "Rift and Rot" is **Writhe and Rot** at tier 2. **Bursting Brood** is the one name I cannot place: it does not appear in the retrievable portion of the Helltide node list, which was itself truncated, so treat it as unverified rather than wrong.
+>
+> The sheet's route is a route, not the tree. Open it in game before budgeting points. See [[Guide - Season 16 War Plans Point Order]]; wudijo's own setups are written up separately but are still in draft, so nothing links to them yet.
 
 > [!question] Where the sheet's layout disagrees with the patch notes
 > The notes swap **Last Gasp ↔ Finely Tuned** and **Initiative ↔ Pathfinder** in the Undercity tree. The sheet's Undercity column shows Last Gasp at 5, Initiative at 6 and Pathfinder at 7 — consistent for the second swap, but **Finely Tuned does not appear anywhere in the column**. Either the tree has more than seven nodes, or the sheet lists only the ones its author uses. Verify node count in game before budgeting points on the swap.
@@ -150,6 +191,16 @@ The patch notes say only what *changed*. This is the layout: one row per point s
 
 New pathing connections between nodes: Grigoire's Gambit ↔ Children of Zir · Children of Zir ↔ Duriel's Invasion · Duriel's Invasion ↔ Embers of Anguish · Varshan's Vengeance ↔ Out of the Cold · Out of the Cold ↔ Blood of Bartuc · Blood of Bartuc ↔ Dog of Astaroth.
 
+The Lair Boss tree holds **7 points**, so the six guaranteed-Unique nodes plus Exotic Armory fit exactly. d4guides publishes three complete spends; they are the closest thing to a solved answer on this tree:
+
+| Setup | 7 points | Who it is for |
+|---|---|---|
+| All boss Uniques | Grigoire's Gambit · Children of Zir · Duriel's Invasion · Embers of Anguish · Out of the Cold · Dog of Astaroth · Exotic Armory | You rotate Helltide, Pit and Nightmare Dungeons |
+| Lair farming | Lair of Runes · Lair of Plenty · Two by Two · Greater Nemesis · Out of the Cold · Dog of Astaroth · Exotic Armory | Hoards are the main loop, dungeons come along |
+| Hordes and Belial | Varshan's Vengeance · Blood of Bartuc · Exotic Armory · Infernal Deception · Out of the Cold · Dog of Astaroth · Lair of Runes | Infernal Hordes main, Belial is the goal |
+
+**Varshan's Vengeance and Blood of Bartuc are unchanged** — Varshan and Bartuc can still drop Uniques in Hordes, just not guaranteed.
+
 ### Undercity nodes
 
 | Node | Change |
@@ -160,6 +211,9 @@ New pathing connections between nodes: Grigoire's Gambit ↔ Children of Zir · 
 | Last Gasp | Time collected from kills and floor transitions **−50%**; killing the District Boss gives Tribute rewards as if Attunement were **2 higher** |
 | Initiative ↔ Pathfinder | Positions swapped |
 | Pathfinder | Tribute rewards as if Attunement were **+1 per 15 seconds of Initiative remaining** at District Boss death, **max +4**. Running out of Initiative before the boss fails the run. **+1 Monster Power** |
+
+> [!question] The boss portal may be gone
+> wudijo (2026-11-28) reports the shortcut to the District Boss is deleted — you must clear all three floors, so the S15 "full Attunement then portal" route no longer exists. He hedges ("it seems"). Nothing in 3.3.0 confirms or denies it. If true it is a larger change than any node swap on this tree, and it makes Last Gasp's −50% time and the Attunement stackers matter for a full run rather than a shortcut. One Undercity run settles it.
 
 ### Pit nodes
 
@@ -190,8 +244,18 @@ New pathing connections between nodes: Grigoire's Gambit ↔ Children of Zir · 
 | Cinder cap | **3,000 → 5,000** (stated as a PTR change) |
 | Chests | Overall loot quality improved; chests now **open instantly** instead of requiring a channel |
 
-> [!question] Does dying still cost Cinders?
-> The notes state only that Cinders no longer reset **between** Helltides and that the cap rose **3,000 → 5,000**. They say nothing about death. Rob2628 (2026-12-01) states that dying still wipes them and that the **Undying Embers** node is what prevents the loss. Unverified in both directions — one Helltide death with and without the node settles it. See [[Guide - Season 16 War Plans Point Order]].
+> [!info] Dying costs half your Cinders, and the two Helltide nodes are the same slot
+> 3.3.0 says nothing about death. The 3.3.0 node data does, and the two nodes are exclusive choices:
+>
+> | State | Rule |
+> |---|---|
+> | No node taken | Dying costs **half** your Cinders. The pre-S16 rule, stated as unchanged by d4guides (two pages) and inferred the same way by timesaver — no source shows a launch-day measurement |
+> | **Undying Embers** | "You lose no Aberrant Cinders on death." |
+> | **Ashes to Ashes** | "On death, lose all your Aberrant Cinders. For every 100 Aberrant Cinders you pick up, you gain an additional 10." |
+>
+> So Rob2628's "dying still wipes them" describes the **Ashes to Ashes** state, not the default. He is quoting one branch of a choice as if it were the base rule.
+>
+> The magnitude matters more than it did: the stack carries between Helltides and caps at **5,000**, so half of 2,000 banked is 1,000 gone. In-game check: one death with no node taken. See [[Guide - Season 16 War Plans Point Order]].
 
 ## Seasonal ranks and blessings
 
@@ -242,15 +306,24 @@ Twenty-six listed. The ones with farm or economy consequences:
 ## Open questions
 
 - **Which Waking Nightmare content survives?** See the conflict flag above. The S15 portal mechanic and the new key route may coexist, or the portals may be gone.
+- **Is the Undercity boss portal really gone?** wudijo says deleted, hedged; 3.3.0 silent. One run settles it — see the Undercity section.
 - **Are Marks of Wisdom really gated behind Lord of Hatred?** The announcement implies it — "players who do not have the Lord of Hatred expansion are unable to earn that currency" — but never states the requirement for Tactics directly beyond "Requires Lord of Hatred".
-- **Do the two new trees share points, or does each have its own pool?** Not stated. The respec currencies are different, which suggests separate pools.
+- **Do the two new trees share points, or does each have its own pool?** Not stated. The respec currencies are different, which suggests separate pools. The 12/132 budgets are separate, so this is now mostly cosmetic.
+- **Do the Boons collectors keep absorbing points past 24?** The reputation curve implies yes — 65,000 per point past 24 — but the tree's shape past the capstones is unobserved.
+- **Does Lessons in Victory multiply or add?** 25 ranks at 4% is +100% as an add; a multiplier on total XP gain would be far stronger. Unstated.
+- **Is the Tactics reward pool actually diluted?** The shared-pool argument is arithmetically true if the pool is a fixed board, and unmeasured either way. Ten rolls at rank 7 with 1 node vs 3 nodes settles it.
 - **Prime Evil Splinter availability.** Capstone dungeons at Torment 10+ tuned to 13 are named the best source — but nothing states whether Splinters are still obtainable elsewhere.
 
 ## Sources
 
 - [Blizzard News — Diablo IV Patch Notes, 3.3.0 Build #74415](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes) — Season Updates, War Plans and activity-tree nodes, Helltides, gameplay, UI, bug fixes
 - [Blizzard News — Advance the War Against Death in Season of Tyrael's Gambit](https://news.blizzard.com/en-us/article/24316979/advance-the-war-against-death-in-season-of-tyraels-gambit) — Dual Reaper, War Plans Tactics, Tyrael's Boons, Hell's Legacy carry-forward, seasonal ranks, launch timing
-- [wudijo — "wudijo Diablo 4 Season 16" compendium sheet](https://docs.google.com/spreadsheets/d/1swFP2MNb1qkdnNA9hEYEskUCi22hoAbvskYAOi867Cw/edit?gid=1896682610) (public link, **updated 2026-11-29**; read via XLSX export) — tab `S16 War Plans`: the seven-tier node layout for all six activity trees and the reward nodes, plus the per-tree respec advice. Written after the author had the 3.3.0 build, so its layout supersedes anything derived from the PTR text
+- [wudijo — "wudijo Diablo 4 Season 16" compendium sheet](https://docs.google.com/spreadsheets/d/1swFP2MNb1qkdnNA9hEYEskUCi22hoAbvskYAOi867Cw/edit?gid=1896682610) (public link, **updated 2026-11-29**; read via XLSX export, re-dumped **2026-12-02** and unchanged) — tab `S16 War Plans`: the seven-tier node layout for all six activity trees and the reward nodes, plus the per-tree respec advice. Written after the author had the 3.3.0 build, so its layout supersedes anything derived from the PTR text
+- [wudijo — "BEST NEW WAR PLAN SETUPS in Diablo 4 Season 16"](https://www.youtube.com/watch?v=74NVCYuArtA) (YouTube, **2026-11-28**, 24:39, 26.6k views at time of reading 2026-12-02) — the commentary behind that sheet: which four trees changed, the Pit stone economy, the Undercity portal claim, round-vs-diamond exclusivity, the 2.1k-Aether Hordes line, the Tactics weighting read, and his Boons start order
+- [d4guides.gg — War Plans Tactics: 12 Points & Lair Boss Uniques](https://d4guides.gg/en/guides/endgame/war-plans-tactics-12-points-and-guaranteed-lair-boss-uniques) (**2026-11-25**) — 12-point budget, 18-node census, Mark of Wisdom rules, the three 7-point Lair Boss setups, the shared-pool dilution rule
+- [d4guides.gg — Tyrael's Boons: Points, Paths, Skill Order](https://d4guides.gg/en/guides/season/tyrael-s-boons-in-season-16-points-best-paths-and-skill-order) (**2026-11-27**) and [War Plans database](https://d4guides.gg/en/database/war-plans) (patch 3.3.0, Dec 1) — 132 points, the 25-rank collectors, the reputation curve, per-tree node counts and tooltip text including Undying Embers and Ashes to Ashes
+- [Mobalytics — War Plans Complete Guide](https://mobalytics.gg/diablo-4/guides/warplans-guide) (updated **2026-12-01**) — launch-day dated, but its prose still carries S15 referents, so weight it as an edited carry-over: activity ranking (Helltide and Undercity S, Lair Boss and NMD A, Pit B, Hordes D) and the six reward quantity tiers
+- [timesaver.gg — Helltide Season 16](https://timesaver.gg/blog/diablo-4-helltide-season-16-guide) (2026-11-26) — the 5,000 cap, the hourly/offset schedule, and an explicit statement that the death rule is inferred rather than patched
 
 ---
 

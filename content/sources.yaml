@@ -110,7 +110,12 @@ sources:
     reliability: high
     update_cadence: frequent
     language: en
-    notes: Top-tier. Actively updated during season. Build guides, tier lists, War Plans reference.
+    notes: >-
+      Top-tier. Actively updated during season. Build guides, tier lists, War Plans reference.
+      CAVEAT (2026-12-02): the War Plans resource page — /d4/resources/war-plans — still carries
+      "Updated October 14, 2026" and describes the pre-3.3.0 seven-tree system with no War Plans
+      Tactics at all. Treat it as a stale primary for Season 16 war-plans material: usable for
+      activity mechanics and the per-difficulty activity-XP table, not for current node data.
 
   - name: Icy Veins
     platform: web
@@ -146,7 +151,27 @@ sources:
     reliability: medium
     update_cadence: weekly
     language: en
-    notes: Build comparisons, War Plans guides. Less consistently updated than Maxroll.
+    notes: >-
+      Build comparisons, War Plans guides. Less consistently updated than Maxroll.
+      Its War Plans Complete Guide is the one routed page carrying a launch-day date (updated
+      2026-12-01), but the prose still says things like "most important resources in Season 15" —
+      an edited carry-over. Use the rankings (Helltide/Undercity S, Hordes D) and the reward
+      quantity tiers; re-check any node detail against d4guides.gg's database.
+
+  - name: d4guides.gg
+    platform: web
+    url: "https://d4guides.gg/en/"
+    specialties: [guides, systems, database, war-plans, season-mechanics]
+    reliability: medium
+    update_cadence: daily
+    language: en
+    notes: >-
+      Added 2026-12-02. Structured 3.3.0 coverage: per-tree databases that list every node with
+      tooltip text and max rank, plus node counts and point budgets (Helltide 17 nodes / 7 points;
+      War Plans Tactics 18 nodes / 12 points), and dated guides. The best source in this vault for
+      "what does this node actually say". Its guides are frequently written pre-launch — the S16
+      war-plans pair is dated Nov 25 and Nov 27 and says so in the text — so prefer the database
+      for values and the guides for route suggestions.
 
   - name: Keengamer
     platform: web
@@ -237,7 +262,9 @@ topics:
     primary: [wudijo, Maxroll]
     secondary: [Rob2628, Icy Veins, Mobalytics, Keengamer]
   "war-plans":
-    primary: [Maxroll, Keengamer]
+    # d4guides.gg leads on currency, not authority: Maxroll's war-plans page is dated Oct 14, 2026
+    # and predates 3.3.0, so it cannot answer a Season 16 question (noted 2026-12-02).
+    primary: [d4guides.gg, Keengamer, Maxroll]
     secondary: [wudijo, Mobalytics, Switchblade Gaming, AOEAH]
   crafting:
     primary: [Maxroll, Icy Veins]
