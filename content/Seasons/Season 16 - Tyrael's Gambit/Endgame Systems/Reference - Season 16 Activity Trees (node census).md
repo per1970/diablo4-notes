@@ -10,7 +10,7 @@ tags:
 season: 16
 expansion: Lord of Hatred
 publish: true
-draft: true
+draft: false
 date: 2026-12-03
 last_refreshed: 2026-12-03
 confidence: community-consensus
@@ -40,14 +40,16 @@ sources_checked:
 
 | Tree | Nodes | Points | Nodes flagged `Exclusive choice` | Nodes the 7-tier route omits |
 |---|---|---|---|---|
-| Tree of Whispers | 14 | 7 | 4 | not in the route table |
+| Tree of Whispers | 14 | 7 | 4 | 7 |
 | Nightmare Dungeons | 13 | 7 | 2 | 6 |
 | Helltide | 17 | 7 | 7 | 10 |
 | The Undercity | 11 | 7 | 0 | 4 |
 | Lair Bosses | 17 | 7 | 0 | 10 |
 | Infernal Hordes | 15 | 7 | 6 | 8 |
 | The Pit | 13 | 7 | 2 | 6 |
-| **Total** | **100** | **49** | **21** | **44** |
+| **Total** | **100** | **49** | **21** | **53** |
+
+The route table's **Reward** column is the Tree of Whispers tree — that is where its seven Whisper nodes sit, not a separate branch.
 
 ## How to read these tables
 
@@ -249,35 +251,37 @@ The five unresolved items carried into this job:
 | Item | Status | Answer |
 |---|---|---|
 | Does **Bursting Brood** exist, or is the name wrong? | Closed | Exists. Helltide, 1 point, no exclusivity: "Maggots and Pangs of Duriel explode when killed and will often drop Boss Trophies." |
-| Does **Finely Tuned** exist? | Closed | Exists. Undercity, 1 point: additional Tuning Prisms at max Attunement, +1 Monster Power. It is one of the 4 Undercity nodes the route omits. |
+| Does **Finely Tuned** exist? | Closed | Exists. Undercity, 1 point: additional Tuning Prisms at max Attunement, +1 Monster Power. It is one of the 5 Undercity nodes the route omits. |
 | Do **Greater Nemesis** / **Ultimate Nemesis** exist, and what gates them? | Closed | Both exist, 1 point each, no exclusivity. Gate chain and the **3 Superior Lair Keys** toll are in the Lair Bosses section above. |
 | Per-tree exclusive partners and max ranks | Closed for ranks, inferred for partners | All 100 nodes rank 1. Ten groups are listed above; two of them are inference and labelled as such. |
 | Do the **Tactics** add-on nodes have their own max rank? | **Open** | Needs the War Plans Tactics database page — the ninth fetch, one past this job's ceiling. The vault's existing Tactics write-up predates the database and does not state it. |
 
 ## Diff against the vault
 
-Against the seven-tier route table in [[Reference - Season 16 Systems & War Plans]] (six activity columns × 7 tiers = 42 cells):
+Against the seven-tier route table in [[Reference - Season 16 Systems & War Plans]] (seven columns × 7 tiers = 49 cells: six activity trees plus the Whispers tree, which that table carries as its **Reward** column):
 
 | Tree | Route names that match a real node | Nodes the route omits | Notable omissions |
 |---|---|---|---|
+| Tree of Whispers | 6 of 7 — **Chaotic Fervor** does not exist | 8 | Grim Mysteries, Corrupted Roots, Roots of Power, Headrotten Feast, Malignant Invasion, Simple Gifts, Material Wealth, Chaotic Favor |
 | Nightmare Dungeons | 7 of 7 | 6 | Horadric Hunter, Altar of Avarice, Cipher Maps, Goblinfall, Rewarded Faith, Greed is Good |
 | Helltide | 7 of 7 | 10 | Bursting Brood, Crimson Scent, Planar Tremors, Infernal Rite, Meat Brothers, Undying Embers, Bound by Blood, Chaotic Echoes, Hated Foe, Night Terrors |
-| The Undercity | 6 of 7 — **Pathfinder** does not exist | 4 | Idols of War, Trials and Tributes, Finely Tuned, Bauble Day |
+| The Undercity | 6 of 7 — **Pathfinder** does not exist | 5 | Idols of War, Trials and Tributes, Thief's Gambit, Finely Tuned, Bauble Day |
 | Lair Bosses | 7 of 7 | 10 | Greater Nemesis, Ultimate Nemesis, Infernal Deception, Nemesis Tides, Golden Hoard, Duriel's Invasion, Children of Zir, Embers of Anguish, Blood of Bartuc, Varshan's Vengeance |
 | Infernal Hordes | 7 of 7 | 8 | Infernal Hoard, Forged in Flame, Flawless Find, Reign in Hell, Pulse of Aether, Cult of Annihilation, Scale of Tathamet, Devil's Deal |
 | The Pit | 7 of 7 | 6 | Choron's Soul, Choron's Flesh, Choron's Shortcut, Choron's Favor, Cursed Rituals, Damned Thieves |
 
-**41 of 42 route cells name a node that exists.** The route is a valid 7-node selection for every tree, and because every node costs 1 point, no cell is unaffordable. What it is not is the tree: it omits 44 of the 86 nodes in those six trees, including all three Helltide exclusive groups' second halves and both Nemesis nodes.
+**47 of 49 route cells name a node that exists.** The route is a valid 7-node selection for every tree, and because every node costs 1 point, no cell is unaffordable. What it is not is the tree: it names 47 of 100 nodes, so it omits 53 — including all three Helltide exclusive groups' second halves, both Nemesis nodes, and the Whispers branch that carries the Corrupted Roots farming line.
 
-Four places where note and database say different things:
+Five places where note and database say different things:
 
 1. **Pathfinder.** The Undercity tier-7 cell. No such node at 3.3.0; `Thief's Gambit` has the effect. Also a cap disagreement — vault "max +4", tooltip "equal to your current base Attunement".
 2. **Helltide exclusivity is seven nodes, not five.** The live note's warning names Ashes to Ashes, Undying Embers, Meat Brothers, Infernal Rite, Planar Tremors and Writhe and Rot — and calls them pairs, which six cannot be. **Crimson Scent is absent from that list**, and the honest shape is two pairs plus a three-way.
 3. **"Cursed Machines" is not a node.** The live note's Pit reading treats it as one; the 3.3.0 tree has `Cursed Offerings`, which is the node that spawns Cursed Machines. Same for `Reign in Hell + Infernal Hoard`, which are two separate Hordes nodes and both real.
 4. **The Last Gasp ↔ Finely Tuned swap cannot be checked here.** The database lists nodes unordered, so it can neither confirm nor refute a position change. What it does establish is that this is a 2-position swap on an 11-node tree, not a missing node — Finely Tuned was always there.
+5. **Chaotic Fervor is not a node either.** The Whispers tier-3 cell. The tree has `Chaotic Favor` — "Completing a Whisper has a small chance to award a Collection of Chaos" — which is the plausible referent, but the names differ and nothing called Fervor exists among the 14 Whispers nodes.
 
-> [!info] One live-note statement is now stale for an unrelated reason
-> The systems note says wudijo's own setups "are still in draft, so nothing links to them yet". The draft flag has since been cleared in the working tree (uncommitted at the time of writing), so that sentence is no longer true. Left for a separate batch — editing that note was out of scope here.
+> [!info] The systems note's draft caveat is gone
+> It said wudijo's own setups "are still in draft, so nothing links to them yet". Both that note and this one are public as of 2026-12-03, and the systems note now links it directly; nothing there points at a draft any more.
 
 ## In-game checks still open
 

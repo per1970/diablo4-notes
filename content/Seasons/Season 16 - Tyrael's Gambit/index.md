@@ -43,8 +43,10 @@ sources_checked:
 ## Endgame Systems
 
 - [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Reference - Season 16 Systems & War Plans|Reference - Season 16 Systems & War Plans]] — War Plans Tactics and Tyrael's Boons, Marks of Wisdom, every retuned activity-tree node, the Helltide schedule, and what carried forward from Season 15 *(mixed)*
+- [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Reference - Season 16 Activity Trees (node census)|Reference - Season 16 Activity Trees (node census)]] — all 100 nodes of the seven activity trees with max rank, exclusive-choice partner and tooltip text, the ten exclusive groups, and a cell-by-cell diff against the seven-tier route *(community-consensus)*
 - [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Reference - Season 16 Paragon Farming|Reference - Season 16 Paragon Farming]] — paragon XP/h for Undercity against Hellwyrm farming, what Paragon 300 costs in hours, Hellwyrm spawn rules, per-zone spot density, and the +100% kill-XP boon *(mixed)*
 - [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Guide - Season 16 War Plans Point Order|Guide - Season 16 War Plans Point Order]] — Rob2628's launch-day point order: Helltide and Lair Bosses pushed to 600% with key rewards under them, the per-tree spend, the Tyrael's Boons Obol plan, and where his node names conflict with the 3.3.0 notes *(speculation)*
+- [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Guide - Season 16 War Plans Setups (wudijo)|Guide - Season 16 War Plans Setups (wudijo)]] — wudijo's three 7-point setups (Helltide Maggots, Lair Boss, Undercity) and the fixed spend under each, read against the node census *(speculation)*
 
 ## Loot & Economy
 

@@ -1,6 +1,6 @@
 ---
 title: Reference - Season 16 Systems & War Plans
-description: Diablo IV patch 3.3.0 systems for Season 16 (Tyrael's Gambit) — War Plans Tactics and its 12 points, Tyrael's Boons and its 132, Marks of Wisdom, the seven-tier node layout for all six activity trees and how much bigger the real trees are, every retuned Lair Boss, Undercity, Pit and Whisper node, the Helltide schedule and Cinder rework, and what carried forward from Season of Hell's Legacy.
+description: Diablo IV patch 3.3.0 systems for Season 16 (Tyrael's Gambit) — War Plans Tactics and its 12 points, Tyrael's Boons and its 132, Marks of Wisdom, the seven-tier node layout across all seven trees (the six activity trees plus the Whispers reward column) and how much bigger the real trees are, every retuned Lair Boss, Undercity, Pit and Whisper node, the Helltide schedule and Cinder rework, and what carried forward from Season of Hell's Legacy.
 tags:
   - diablo4
   - season16
@@ -12,7 +12,7 @@ expansion: Lord of Hatred
 publish: true
 draft: false
 date: 2026-11-29
-last_refreshed: 2026-12-02
+last_refreshed: 2026-12-03
 confidence: mixed
 sources_checked:
   - Blizzard News 3.3.0 patch notes (text supplied 2026-11-29)
@@ -20,7 +20,7 @@ sources_checked:
   - wudijo — Season 16 compendium sheet, S16 War Plans tab (updated 2026-11-29; re-dumped 2026-12-02, unchanged)
   - wudijo — "BEST NEW WAR PLAN SETUPS in Diablo 4 Season 16" (YouTube, 2026-11-28) — per-tree setups, read from transcript
   - Rob2628 — Season 16 War Plans point order (uploaded 2026-12-01) — node names absent from the tier table
-  - d4guides.gg — War Plan Tactics guide (2026-11-25), Tyrael's Boons guide (2026-11-27), War Plans database (patch 3.3.0, Dec 1)
+  - d4guides.gg — War Plans database, all seven activity-tree pages (patch 3.3.0, page dated Dec 1 2026; read 2026-12-03) — node counts, max ranks, exclusivity flags, tooltip text
   - d4guides.gg / timesaver.gg — Helltide death rule and Cinder cap (read 2026-12-02)
   - Mobalytics — War Plans Complete Guide (updated 2026-12-01)
 ---
@@ -139,14 +139,16 @@ The patch notes say only what *changed*. This is the layout: one row per point s
 **Jade Epiphany is the first Undercity point** — that is the whole leveling route in [[Guide - Season 16 Leveling 1-70|Season 16 Leveling 1-70]], and the reason one point is enough to switch Undercity on.
 
 > [!warning] This is one node per tier, not the whole tree
-> Each column lists the node wudijo's sheet *takes* at that tier. Branches are omitted. The trees are far bigger than seven nodes: the 3.3.0 node data puts the **Helltide tree at 17 nodes and 7 points**, five of them `Exclusive choice` pairs — **Ashes to Ashes ↔ Undying Embers**, **Meat Brothers**, **Infernal Rite**, **Planar Tremors**, **Writhe and Rot** (d4guides database, patch 3.3.0).
+> Each column lists the node wudijo's sheet *takes* at that tier. Branches are omitted. The trees are far bigger than seven nodes: the 3.3.0 node data puts the **Helltide tree at 17 nodes and 7 points**, and **seven** of its nodes carry the `Exclusive choice` flag — two pairs (**Ashes to Ashes ↔ Undying Embers**, **Infernal Rite ↔ Meat Brothers**) and one three-way (**Planar Tremors ↔ Writhe and Rot ↔ Crimson Scent**, which each force a different Hellmouth outcome). Across all seven trees 21 nodes sit in 10 groups, and every node in every activity tree is `max. rank 1`, so 7 points buys exactly 7 nodes. Node-by-node: [[Reference - Season 16 Activity Trees (node census)|the activity-tree census]] (d4guides database, patch 3.3.0).
 >
-> That places most of the naming gap in Rob2628's launch-day order (2026-12-01). **Undying Embers** is a branch, not a tier. **Hell's Prize** — his "health price" — is confirmed by its own tooltip as the 666-Cinder chest, and sits at tier 5 here. His "Rift and Rot" is **Writhe and Rot** at tier 2. **Bursting Brood** is the one name I cannot place: it does not appear in the retrievable portion of the Helltide node list, which was itself truncated, so treat it as unverified rather than wrong.
+> That places most of the naming gap in Rob2628's launch-day order (2026-12-01). **Undying Embers** is a branch, not a tier. **Hell's Prize** — his "health price" — is confirmed by its own tooltip as the 666-Cinder chest, and sits at tier 5 here. His "Rift and Rot" is **Writhe and Rot** at tier 2. **Bursting Brood** is placed as of 2026-12-03: it is a real Helltide node at 1 point — "Maggots and Pangs of Duriel explode when killed and will often drop Boss Trophies" — which is exactly the boss-trophy reason he gives for taking it.
 >
-> The sheet's route is a route, not the tree. Open it in game before budgeting points. See [[Guide - Season 16 War Plans Point Order]]; wudijo's own setups are written up separately but are still in draft, so nothing links to them yet.
+> The sheet's route is a route, not the tree. Open it in game before budgeting points. See [[Guide - Season 16 War Plans Point Order]] for Rob2628's launch-day order, and wudijo's own [[Guide - Season 16 War Plans Setups (wudijo)|War Plans setups]] for the three 7-point versions this table is drawn from.
 
-> [!question] Where the sheet's layout disagrees with the patch notes
-> The notes swap **Last Gasp ↔ Finely Tuned** and **Initiative ↔ Pathfinder** in the Undercity tree. The sheet's Undercity column shows Last Gasp at 5, Initiative at 6 and Pathfinder at 7 — consistent for the second swap, but **Finely Tuned does not appear anywhere in the column**. Either the tree has more than seven nodes, or the sheet lists only the ones its author uses. Verify node count in game before budgeting points on the swap.
+> [!info] Both swaps check out — but Pathfinder ships under another name
+> The notes swap **Last Gasp ↔ Finely Tuned** and **Initiative ↔ Pathfinder**. The Undercity tree at 3.3.0 has **11 nodes**, so the sheet's seven-node column is a selection, not the tree: **Finely Tuned exists** (1 point — extra Tuning Prisms at max Attunement, +1 Monster Power) and Last Gasp is there too, so both swaps are live and neither node is missing.
+>
+> **Pathfinder does not exist under that name.** The node ships as **Thief's Gambit** — same effect, but the cap reads "up to a maximum equal to your current base Attunement" instead of the sheet's flat **+4**. Node-by-node: [[Reference - Season 16 Activity Trees (node census)|the activity-tree census]].
 
 #### Per-tree reading of the layout
 
@@ -210,7 +212,7 @@ The Lair Boss tree holds **7 points**, so the six guaranteed-Unique nodes plus E
 | Last Gasp ↔ Finely Tuned | Positions swapped |
 | Last Gasp | Time collected from kills and floor transitions **−50%**; killing the District Boss gives Tribute rewards as if Attunement were **2 higher** |
 | Initiative ↔ Pathfinder | Positions swapped |
-| Pathfinder | Tribute rewards as if Attunement were **+1 per 15 seconds of Initiative remaining** at District Boss death, **max +4**. Running out of Initiative before the boss fails the run. **+1 Monster Power** |
+| Pathfinder — ships as **Thief's Gambit** | Tribute rewards as if Attunement were **+1 per 15 seconds of Initiative remaining** at District Boss death, capped at **your current base Attunement** (the sheet reads this as a flat **max +4**). Running out of Initiative before the boss fails the run. **+1 Monster Power** |
 
 > [!question] The boss portal may be gone
 > wudijo (2026-11-28) reports the shortcut to the District Boss is deleted — you must clear all three floors, so the S15 "full Attunement then portal" route no longer exists. He hedges ("it seems"). Nothing in 3.3.0 confirms or denies it. If true it is a larger change than any node swap on this tree, and it makes Last Gasp's −50% time and the Attunement stackers matter for a full run rather than a shortcut. One Undercity run settles it.
@@ -224,7 +226,7 @@ The Lair Boss tree holds **7 points**, so the six guaranteed-Unique nodes plus E
 | Choron's Wager ↔ Cursed Merchant | Positions swapped |
 | Cursed Merchant | Adds **Artificer's Stones** to the Pit's end-of-run rewards |
 | Cursed Rituals | The three separate currencies are removed. Activating ritual sites now costs **Artificer's Stones**. Rewards adjusted |
-| Cursed Machines | Each activated machine additionally treats **Glyph Upgrade Success Chance as 5 tiers higher** |
+| Cursed Machines *(mechanic, not a node)* | Each activated machine additionally treats **Glyph Upgrade Success Chance as 5 tiers higher**. Machines are spawned by the **Cursed Offerings** node; no tree node carries the name, which is why the census lists 13 Pit nodes and this is not one of them (d4guides census, 3.3.0) |
 
 ### Whisper nodes
 
