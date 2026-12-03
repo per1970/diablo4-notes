@@ -11,6 +11,14 @@ date: 2026-09-16
 
 # Vault Changelog
 
+## 2026-12-03
+
+- **Added:** Reference - Season 16 Activity Trees (node census) (`draft: true`) — all **100** nodes of the seven War Plans activity trees at patch 3.3.0 (Whispers 14, Nightmare Dungeons 13, Helltide 17, Undercity 11, Lair Bosses 17, Hordes 15, Pit 13), each with max rank, exclusive-choice partner and the database's tooltip text, plus the ten exclusive-choice groups in one table and a cell-by-cell diff against the seven-tier route table.
+- **Note:** Four of the five open items close. `Bursting Brood` exists (Helltide, 1 point, Maggots and Pangs of Duriel drop Boss Trophies). `Finely Tuned` exists (Undercity, 1 point, Tuning Prisms at max Attunement). `Ultimate Nemesis` exists and its tooltip names the toll: **3 Superior Lair Keys**, +5 Monster Power inside, 10 Hoard Chests of loot on the kill, gated behind clearing the Greater Nemesis Lair. Every one of the 100 activity nodes is `max. rank 1` — a 7-point tree buys exactly 7 nodes, and the "cap 3 per node" rule is Tactics-only.
+- **Note:** The fifth stays open. Tactics add-on max rank needs the `/war-plan-tactics` database page, which was the ninth fetch against an eight-page ceiling; listed with the in-game check instead of fetched.
+- **Note:** Three live-note discrepancies found and **not** fixed, per scope: the route table's Undercity tier-7 `Pathfinder` is `Thief's Gambit` in the 3.3.0 tree (and the caps disagree — "max +4" against "equal to your current base Attunement"); the Helltide warning counts five exclusive nodes when the database flags seven and `Crimson Scent` is missing from the list; and `Cursed Machines` is a mechanic under `Cursed Offerings`, not a node. Also flagged: the systems note's "wudijo's setups are still in draft" sentence is now stale, since that flag was cleared in the working tree the same day.
+- **Note:** Single source — d4guides.gg's War Plans database, whose seven tree pages all self-date `Patch 3.3.0 Updated: Dec 1, 2026`. One source cannot be `confirmed`, so the note carries `confidence: community-consensus`. Nothing verified in-game; the two inferred exclusive groups and the Altar-of-Avarice prerequisite are marked `[!question]` with the in-game check named.
+
 ## 2026-12-01
 
 - **Added:** Reference - Season 16 Farming Sources (`draft: true`) — the `S16 How to farm EVERYTHING` tab in full: sourcing for Horadric items, keys, tributes, Aspects, Mythics and the Spark economy, every crafting material, gems, gold, runes and target-farmable Uniques; plus the Corrupted Roots zone map and the escalation loot multipliers (×2/×3/×4).
