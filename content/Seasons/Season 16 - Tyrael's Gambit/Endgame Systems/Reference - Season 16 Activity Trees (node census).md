@@ -1,6 +1,6 @@
 ---
 title: Reference - Season 16 Activity Trees (node census)
-description: Every node in the seven Season 16 War Plans activity trees — 100 nodes across Tree of Whispers, Nightmare Dungeons, Helltide, The Undercity, Lair Bosses, Infernal Hordes and The Pit — with max rank, exclusive-choice partner and the patch 3.3.0 tooltip, plus where the seven-tier route table disagrees with the real tree.
+description: Every node in the seven Season 16 War Plans activity trees — 100 nodes across Tree of Whispers, Nightmare Dungeons, Helltide, The Undercity, Lair Bosses, Infernal Hordes and The Pit — with max rank, exclusive-choice partner and the patch 3.3.0 tooltip, plus the 18 War Plans Tactics nodes and their rank caps, and where the seven-tier route table disagrees with the real tree.
 tags:
   - diablo4
   - season16
@@ -12,7 +12,7 @@ expansion: Lord of Hatred
 publish: true
 draft: false
 date: 2026-12-03
-last_refreshed: 2026-12-03
+last_refreshed: 2026-12-06
 confidence: community-consensus
 sources_checked:
   - d4guides.gg War Plans database index (patch 3.3.0, page dated Dec 1 2026; read 2026-12-03)
@@ -23,6 +23,7 @@ sources_checked:
   - d4guides.gg Lair Bosses tree (17 nodes; read 2026-12-03)
   - d4guides.gg Infernal Hordes tree (15 nodes; read 2026-12-03)
   - d4guides.gg Pit of Artificers tree (13 nodes; read 2026-12-03)
+  - d4guides.gg War Plans Tactics (18 nodes — 16 at max rank 3, 2 at max rank 1; read 2026-12-06)
 ---
 
 # Reference - Season 16 Activity Trees (node census)
@@ -32,7 +33,7 @@ sources_checked:
 >
 > Single source: d4guides.gg's structured War Plans database, whose per-tree pages state "all N nodes with effects and max ranks" and self-date `Patch 3.3.0 — Updated: Dec 1, 2026`. Every page was read 2026-12-03. One source is not confirmation, so this is `community-consensus` and not `confirmed`; the tooltip text is the database's wording, not Blizzard's, and has typos in places ("geneic", "a chance to to ambush") that are reproduced as found rather than silently repaired.
 >
-> Tactics (18 nodes, 12 points) and Tyrael's Boons (28 nodes, 132 points) are **not** covered here. Tactics already has its ranks and budget established in [[Reference - Season 16 Systems & War Plans]]; per-node effects for both are still missing.
+> **Tactics is covered as of 2026-12-06** — 18 nodes, 12 points, 16 capped at rank 3 and two at rank 1; the table is below. Tyrael's Boons (28 nodes, 132 points) are still **not** covered here: the vault holds its budget and Marks of Wisdom rules in [[Reference - Season 16 Systems & War Plans]], but no per-node effects.
 >
 > This supersedes the route table in [[Reference - Season 16 Systems & War Plans]] as the node list only. That note's table stays a route summary — the diff at the end of this note says exactly which of its cells hold.
 
@@ -53,7 +54,7 @@ The route table's **Reward** column is the Tree of Whispers tree — that is whe
 
 ## How to read these tables
 
-**Every node in all seven trees is `max. rank 1`.** The database renders rank pips wherever a node has more than one rank — it advertises "Ranked nodes show their maximum (e.g. 0/3)" — and none of the 100 activity nodes carries one. So a 7-point tree buys exactly **7 nodes, each taken once**. There is no node you can double up on, and the "cap 3 points per node" rule in the Tactics write-up applies to Tactics only.
+**Every node in all seven trees is `max. rank 1`.** The database renders rank pips wherever a node has more than one rank — it advertises "Ranked nodes show their maximum (e.g. 0/3)" — and none of the 100 activity nodes carries one. So a 7-point tree buys exactly **7 nodes, each taken once**. There is no node you can double up on, and the "cap 3 points per node" rule in the Tactics write-up applies to Tactics only — and not uniformly even there: 16 of its 18 nodes cap at 3, `Escalation Dungeons` and `Greater Helltide` at 1.
 
 **`Exclusive choice` is a per-node flag, not a stated pair.** The database marks each node that sits in a mutually-exclusive group but never names the partner. Partners below are read off the tooltips: where two tooltips describe the same slot contradictorily the pair is certain, and where membership rests on construction instead of wording it is marked [!question].
 
@@ -244,6 +245,36 @@ The route table's **Reward** column is the Tree of Whispers tree — that is whe
 > [!info] Artificer's Stones are a loop, not a cost
 > Four nodes pay or spend them — `Cursed Rituals` spends at Ritual Sites, `Cursed Merchant` earns after the Guardian, `Cursed Offerings` spends on Cursed Machines, `Choron's Wager` pays a large sum on completion. Taking two or more compounds; taking one gives you somewhere to put a pile you cannot otherwise spend.
 
+## War Plans Tactics — 18 nodes, 12 points
+
+Added 2026-12-06 from the same database, closing the last open item. These nodes **do** take ranks, and the cap is not uniform — which is where the "3 points per node" shorthand breaks.
+
+| Node | Cap | Effect as the database states it |
+|---|---|---|
+| Helltide | 3 | Chance that Helltide activity nodes can appear **+200%** |
+| Infernal Hordes | 3 | Chance that Infernal Hordes activity nodes can appear **+200%** |
+| Nightmare Dungeons | 3 | Chance that Nightmare Dungeon activity nodes can appear **+200%** |
+| Lair Bosses | 3 | Chance that Lair Boss activity nodes can appear **+200%** |
+| The Pit | 3 | Chance that The Pit activity nodes can appear **+200%** |
+| Undercity | 3 | Chance that Undercity activity nodes can appear **+200%** |
+| Talisman Rewards | 3 | Chance that War Plans rewards are Talisman items **+200%** |
+| Horadric Cube Rewards | 3 | Chance that War Plans rewards are Horadric Cube items **+200%** |
+| Activity Key Rewards | 3 | Chance that War Plans rewards are Activity Keys **+200%** |
+| Rune Rewards | 3 | Chance that War Plans rewards are Runes **+200%** |
+| Salvage Rewards | 3 | Chance that War Plans rewards are Salvage **+200%** |
+| Gem Rewards | 3 | Chance that War Plans rewards are Gems **+200%** |
+| Gold Rewards | 3 | Chance that War Plans rewards are Gold **+200%** |
+| Jewelry Rewards | 3 | Chance that War Plans rewards are Jewelry **+300%** |
+| Weapon Rewards | 3 | Chance that War Plans rewards are Weapons **+300%** |
+| Armor Rewards | 3 | Chance that War Plans rewards are Armor **+300%** |
+| Escalation Dungeons | **1** | Nightmare Dungeon activity nodes have a higher chance to roll as Escalation Dungeons |
+| Greater Helltide | **1** | Helltide activity nodes have a higher chance to roll as Greater Helltide |
+
+**16 of 18 cap at rank 3; two cap at rank 1.** `Escalation Dungeons` and `Greater Helltide` are the sub-choice pair the systems note describes — one point each, and only after a point is already in Helltides or Nightmare Dungeons. So the maximum spend here is 16 × 3 + 2 × 1 = **50 ranks**, and a 12-point budget is always a selection: it cannot max even one activity branch alongside a reward branch.
+
+> [!info] The percentage is one figure, not a ladder
+> Each row above quotes the single number the database prints. The vault's Tactics write-up has the activity and reward chances climbing **200/400/600%**, which makes the quoted 200% the first-rank value. The three nodes at **300%** would then climb 300/600/900% — a higher ladder no page states, so treat that as inference and the 200 group as the verified part.
+
 ## What this closes, and what it does not
 
 The five unresolved items carried into this job:
@@ -254,7 +285,7 @@ The five unresolved items carried into this job:
 | Does **Finely Tuned** exist? | Closed | Exists. Undercity, 1 point: additional Tuning Prisms at max Attunement, +1 Monster Power. It is one of the 5 Undercity nodes the route omits. |
 | Do **Greater Nemesis** / **Ultimate Nemesis** exist, and what gates them? | Closed | Both exist, 1 point each, no exclusivity. Gate chain and the **3 Superior Lair Keys** toll are in the Lair Bosses section above. |
 | Per-tree exclusive partners and max ranks | Closed for ranks, inferred for partners | All 100 nodes rank 1. Ten groups are listed above; two of them are inference and labelled as such. |
-| Do the **Tactics** add-on nodes have their own max rank? | **Open** | Needs the War Plans Tactics database page — the ninth fetch, one past this job's ceiling. The vault's existing Tactics write-up predates the database and does not state it. |
+| Do the **Tactics** add-on nodes have their own max rank? | Closed | **Yes, and it is not uniform: 16 of 18 cap at rank 3, but `Escalation Dungeons` and `Greater Helltide` cap at rank 1.** The full 18-node table is above. The ninth fetch was spent on `/war-plan-tactics` on 2026-12-06. |
 
 ## Diff against the vault
 
@@ -285,7 +316,7 @@ Five places where note and database say different things:
 
 ## In-game checks still open
 
-- **Tactics add-on ranks.** Hover `Greater Helltide` and `Escalation Dungeons` in the Tactics tree and read the pips. If they show `0/3` like the activity nodes at cap 3, the 12-point budget buys fewer distinct add-ons than the node count suggests.
+- **Tactics cap on the two add-ons.** The database says `Escalation Dungeons` and `Greater Helltide` cap at 1 while the other 16 cap at 3. If an in-game hover shows `0/3` on either, the page is wrong about the cap and a single point buys three ranks of one add-on — worth knowing before spending.
 - **Does Altar of Avarice require Horadric Hunter?** If the tree greys out Avarice/Cipher Maps until Hunter is taken, the NMD pair costs 2 points before it does anything.
 - **Helltide group 5 and group 6 membership.** One look at the branch geometry settles both inferences in the exclusive-choice table near the top of this note without playing.
 - **Pathfinder vs Thief's Gambit naming.** Hover the node in the Undercity tree and read its name off the in-game tooltip, then check whether the cap reads 4 or "base Attunement".
@@ -301,6 +332,7 @@ Five places where note and database say different things:
   - Lair Bosses — https://d4guides.gg/en/database/war-plans/lair-bosses
   - Infernal Hordes — https://d4guides.gg/en/database/war-plans/infernal-hordes
   - The Pit — https://d4guides.gg/en/database/war-plans/pit-of-artificers
+- War Plans Tactics — https://d4guides.gg/en/database/war-plans/war-plan-tactics — all 18 nodes, their max ranks and first-rank effect text; read 2026-12-06, same self-date `Patch 3.3.0 Updated: Dec 1, 2026`. The ninth page against this job's original eight-page ceiling, spent with approval.
 - Registry entry: `d4guides.gg` in `sources.yaml`, `reliability: medium`, `update_cadence: daily`. Its own note there stands: prefer the database for values, the site's guides for routes — those guides are dated Nov 25 and Nov 27 and were written pre-launch.
 
 Related: [[Reference - Season 16 Systems & War Plans]] · [[Guide - Season 16 War Plans Point Order]]

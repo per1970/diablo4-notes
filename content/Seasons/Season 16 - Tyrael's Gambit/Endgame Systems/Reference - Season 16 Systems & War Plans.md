@@ -78,7 +78,7 @@ Respec applies to War Plans Tactics and all Activity trees — **except Tyrael's
 | Points | **12 total** — ranks 1–9 award one each, **rank 10 awards three** (Blizzard developer update). Reach rank 10 in "just under 50" completed activities (d4guides, pre-launch estimate, unverified) |
 | Nodes | **18** — 6 activity, 2 add-ons, 10 rewards |
 | Reward nodes | Talisman · Horadric Cube · Activity Key · Salvage · Gem · Gold · Jewelry · Weapon · Armor · **Runes** |
-| Cap per node | 3 points, so 12 points fill exactly **four** nodes |
+| Cap per node | **3 points** on the 16 activity and reward nodes — 12 points fill exactly four — but the two sub-choice nodes, **Escalation Dungeons** and **Greater Helltide**, cap at **1** (d4guides database, 3.3.0; node table in [[Reference - Season 16 Activity Trees (node census)|the census]]) |
 
 **The reward pool is shared, so reward nodes dilute each other.** Every extra reward node you take makes the others relatively rarer; activities behave the same way. Six nodes at 2 points each is worse than four at 3 — which is why the advice converges on "two activities you actually farm, two rewards you actually need".
 

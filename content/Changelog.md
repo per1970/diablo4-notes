@@ -11,6 +11,13 @@ date: 2026-09-16
 
 # Vault Changelog
 
+## 2026-12-06
+
+- **Added:** the **18 War Plans Tactics nodes** to the activity-tree census, each with its rank cap and effect text. This closes the last of the five handover items — all five are now closed in writing. The cap is **not** uniform: **16 nodes cap at rank 3**, but `Escalation Dungeons` and `Greater Helltide` cap at **rank 1**. Against a 12-point budget the maximum spend is 16 × 3 + 2 × 1 = **50 ranks**, so the budget is always a selection and no branch can be maxed.
+- **Corrected:** the systems note's "Cap per node — 3 points, so 12 points fill exactly four nodes". True for the 16 ranked nodes; false for the two add-ons, which take one point each and cannot be ranked further.
+- **Note:** the database prints one percentage per Tactics node — 200% for the six activity and seven reward nodes, 300% for Jewelry, Weapon and Armor. Read against the vault's 200/400/600 ladder that is the **first-rank** value, which makes the 300 group climb 300/600/900% — a higher ladder no page states, marked as inference in the note.
+- **Note:** the ninth page against the original eight-page fetch ceiling, spent on `/database/war-plans/war-plan-tactics` with approval.
+
 ## 2026-12-03
 
 - **Added:** Reference - Season 16 Activity Trees (node census) (`draft: true`) — all **100** nodes of the seven War Plans activity trees at patch 3.3.0 (Whispers 14, Nightmare Dungeons 13, Helltide 17, Undercity 11, Lair Bosses 17, Hordes 15, Pit 13), each with max rank, exclusive-choice partner and the database's tooltip text, plus the ten exclusive-choice groups in one table and a cell-by-cell diff against the seven-tier route table.
