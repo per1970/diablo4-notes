@@ -11,10 +11,11 @@ expansion: Lord of Hatred
 publish: true
 draft: false
 date: 2026-11-29
-last_refreshed: 2026-12-01
+last_refreshed: 2026-12-06
 sources_checked:
   - Blizzard News 3.3.0 patch notes 24316980
   - Blizzard News S16 announcement 24316979
+  - wudijo / Mekuna / Rob2628 videos, 2026-12-03 to 2026-12-06 — hub bullet text and the two linked farming notes
 ---
 
 > [!d4-hero] D4 Season 16 Notes
@@ -44,14 +45,14 @@ sources_checked:
 
 - [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Reference - Season 16 Systems & War Plans|Reference - Season 16 Systems & War Plans]] — War Plans Tactics and Tyrael's Boons, Marks of Wisdom, every retuned activity-tree node, the Helltide schedule, and what carried forward from Season 15 *(mixed)*
 - [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Reference - Season 16 Activity Trees (node census)|Reference - Season 16 Activity Trees (node census)]] — all 100 nodes of the seven activity trees with max rank, exclusive-choice partner and tooltip text, the ten exclusive groups, the 18 War Plans Tactics nodes with their rank caps, and a cell-by-cell diff against the seven-tier route *(community-consensus)*
-- [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Reference - Season 16 Paragon Farming|Reference - Season 16 Paragon Farming]] — paragon XP/h for Undercity against Hellwyrm farming, what Paragon 300 costs in hours, Hellwyrm spawn rules, per-zone spot density, and the +100% kill-XP boon *(mixed)*
+- [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Reference - Season 16 Paragon Farming|Reference - Season 16 Paragon Farming]] — the live 69-hour Helltide run to Paragon 300 set against the pre-launch Undercity and Hellwyrm rates, the kill-XP engine node by node, what Paragon 300 costs, Hellwyrm spawn rules, per-zone spot density, and why the +100% kill-XP boon flipped *(mixed)*
 - [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Guide - Season 16 War Plans Point Order|Guide - Season 16 War Plans Point Order]] — Rob2628's launch-day point order: Helltide and Lair Bosses pushed to 600% with key rewards under them, the per-tree spend, the Tyrael's Boons Obol plan, and where his node names conflict with the 3.3.0 notes *(speculation)*
 - [[Seasons/Season 16 - Tyrael's Gambit/Endgame Systems/Guide - Season 16 War Plans Setups (wudijo)|Guide - Season 16 War Plans Setups (wudijo)]] — wudijo's three 7-point setups (Helltide Maggots, Lair Boss, Undercity) and the fixed spend under each, read against the node census *(speculation)*
 
 ## Loot & Economy
 
 - [[Seasons/Season 16 - Tyrael's Gambit/Loot & Economy/Reference - Season 16 Horadric Items & Cube|Reference - Season 16 Horadric Items & Cube]] — what Horadric items are, the Transmutation recipe, the Armor/Weapon affix split, all eight classes' Seal rewrites, and the Damage Reduction fix that ended PTR's 100%-DR Barbarian *(mixed)*
-- [[Seasons/Season 16 - Tyrael's Gambit/Loot & Economy/Reference - Season 16 Farming Sources|Reference - Season 16 Farming Sources]] — where every material, currency, gem, seal, charm, rune and target-farmable Unique comes from, importance-ordered per resource; the escalation ×2/×3/×4 loot multipliers and the Corrupted Roots zone map *(mixed)*
+- [[Seasons/Season 16 - Tyrael's Gambit/Loot & Economy/Reference - Season 16 Farming Sources|Reference - Season 16 Farming Sources]] — where every material, currency, gem, seal, charm, rune and target-farmable Unique comes from, importance-ordered per resource; the escalation ×2/×3/×4 loot multipliers, the Corrupted Roots zone map, the Pit → Splinter → Hellfire Torch economy with its 666-stone price, and where the sources disagree *(mixed)*
 
 ---
 
@@ -64,7 +65,7 @@ sources_checked:
 | **Tyrael's Boons** | Season-only tree to tailor non-combat progression. Four paths, up to 4 of 6 nodes each, all four paths selectable. Respec costs 5,000,000 Gold per point — Gold precisely because expansion-free players cannot earn Marks of Wisdom |
 | **Horadric Items** | New Legendary class from the Úllo Sar. Jewellery affix = **+1 set-bonus count** for one Talisman set, and unlike Seal of the Diamond Mind you need only 1 charm equipped to get that 2-piece. Armour and weapon affixes add effects that switch on at a 2-piece minimum |
 | **Helltides** | One Helltide is always up in the original zones on the hour; a second is always up in Nahantu or Skovos, offset 30 minutes. Aberrant Cinders no longer reset between Helltides — cap **3,000 → 5,000**. Chests improved and now open instantly |
-| **Hell's Legacy carry-forward** | Prime Evil Council is permanent in Uber Tristram (no summon materials, but each player needs their own Wirt's Lucky Coin for the Hoard chest). S15 capstone dungeons return at Torment 10+, monsters tuned to Torment 13. Large Waking Nightmares return **only** via Chronicle of Nightmares keys. Legacy Uniques, Annihilus Seal and Hellfire Torch stay |
+| **Hell's Legacy carry-forward** | Prime Evil Council is permanent in Uber Tristram (no summon materials, but each player needs their own Wirt's Lucky Coin — transmuted in the Cube from one Splinter each of Terror, Destruction and Hatred — to open the Council's Hoard chest). S15 capstone dungeons return at Torment 10+, monsters tuned to Torment 13. Large Waking Nightmares return **only** via Chronicle of Nightmares keys. Legacy Uniques, Annihilus Seal and Hellfire Torch stay |
 | **Season rewards** | Nine ranks: up to 11 Skill Points, 42 Paragon Points, 13 Resplendent Sparks, 5 Mythic Unique Journey Caches. Five Urns: Tyrael's Blessing, Reclamation, Ancestral Whispers, Masterworking, Glyphs |
 | **Class rebalance** | Druid carries the largest design change (tag inheritance removed, Earth→Fortify and Bear→Resolve split, Overpower replacing Resolve on several upgrades). Warlock carries the largest numeric pass. Sorcerer's Incinerate is reworked around a new *Intensity* term |
 
@@ -74,6 +75,7 @@ sources_checked:
 - **A tier list.** Day-1 lists appear after launch. Anything claiming to rank S16 builds before December 1 is extrapolation.
 - **Patches 3.2.2 through 3.2.4.** The vault's Season 15 record is 3.2.1. Three patches have landed since and are not documented here.
 - Whether **Horadric Transmutation** accepts Crafted, Mythic or already-modded items — the notes state only that affix re-roll does not function with jewellery.
+- **A timed paragon rate.** Rob2628's 69-hour run is the first post-launch paragon number on the site, and it is a playtime counter rather than a measurement — nothing has timed an hour of the Helltide loop, and no post-nerf Undercity rate exists.
 
 ## Previous Season
 

@@ -44,6 +44,19 @@ sources:
       are ONE artifact published on two domains. Count it once when weighing source consensus —
       counting both as independent overstates agreement (noted 2026-09-16).
 
+  - name: Mekuna
+    platform: youtube
+    url: "https://www.youtube.com/@Mekuna7"
+    specialties: [builds, sorcerer, endgame, farming]
+    reliability: high
+    update_cadence: frequent
+    language: en
+    notes: >-
+      Sorcerer build specialist — ball lightning in S16. Priced the Pit Cursed Merchant
+      Splinter economy and the guaranteed Hellfire Torch route (2026-12-03), which is the only
+      live source the vault has for either. Single-source on all of those numbers, and his
+      per-hour figure contradicts his own stone-per-run arithmetic (noted 2026-12-06).
+
   - name: RageGamingVideos
     platform: youtube
     url: "https://www.youtube.com/@RageGamingVideos"

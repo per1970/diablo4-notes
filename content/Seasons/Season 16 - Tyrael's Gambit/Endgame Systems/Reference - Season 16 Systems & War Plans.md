@@ -314,7 +314,7 @@ Twenty-six listed. The ones with farm or economy consequences:
 - **Do the Boons collectors keep absorbing points past 24?** The reputation curve implies yes — 65,000 per point past 24 — but the tree's shape past the capstones is unobserved.
 - **Does Lessons in Victory multiply or add?** 25 ranks at 4% is +100% as an add; a multiplier on total XP gain would be far stronger. Unstated.
 - **Is the Tactics reward pool actually diluted?** The shared-pool argument is arithmetically true if the pool is a fixed board, and unmeasured either way. Ten rolls at rank 7 with 1 node vs 3 nodes settles it.
-- **Prime Evil Splinter availability.** Capstone dungeons at Torment 10+ tuned to 13 are named the best source — but nothing states whether Splinters are still obtainable elsewhere.
+- **Prime Evil Splinter availability.** Capstone dungeons at Torment 10+ tuned to 13 are the best source. **Resolved 2026-12-06:** Splinters also drop at a low rate from **tormented bosses**, and the Pit's **`Cursed Merchant`** sells any colour for **666 Artificer's Stones**. One Splinter each of Terror (Diablo), Destruction (Baal) and Hatred (Mephisto) transmutes to a **Wirt's Lucky Coin**, which opens the Council's Hoard chest. See [[Reference - Season 16 Farming Sources|Season 16 Farming Sources]].
 
 ## Sources
 
